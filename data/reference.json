@@ -1,0 +1,2057 @@
+{
+  "GIFTS": [
+    {
+      "nom": "BOND DE LIÈVRE",
+      "categorie": "Universel",
+      "renomTotal": 1,
+      "renomType": "Gloire",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Force + Gloire",
+      "duree": "—",
+      "effet": "Force+Gloire : bond de 3 m à l'horizontale ou 2 m à la verticale par réussite.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "COUP RAGEUR",
+      "categorie": "Universel",
+      "renomTotal": 1,
+      "renomType": "Gloire",
+      "cout": "1 test de Rage",
+      "action": "gratuite",
+      "groupement": "—",
+      "duree": "une attaque",
+      "effet": "Test de Rage : dés bonus (=Gloire) sur une seule attaque de Bagarre.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "PATTES DE CHAT",
+      "categorie": "Universel",
+      "renomTotal": 1,
+      "renomType": "Honneur",
+      "cout": "1 point de Volonté",
+      "action": "gratuite",
+      "groupement": "aucun (Astuce + Survie pour l’activer par",
+      "duree": "une scène",
+      "effet": "Équilibre parfait, immunisé aux chutes ≤ 10×Honneur mètres ; activable par réflexe (Astuce+Survie diff.3).",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "REGARD DE TUEUR",
+      "categorie": "Universel",
+      "renomTotal": 1,
+      "renomType": "Honneur",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Charisme + Honneur opposé à Sang-froid",
+      "duree": "une scène",
+      "effet": "Charisme+Honneur vs Sang-froid+Résolution : fait fuir/soumettre humains et animaux à 2 m.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "SENS PENUMBRAUX",
+      "categorie": "Universel",
+      "renomTotal": 1,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "gratuite",
+      "groupement": "Intelligence + Sagesse",
+      "duree": "une scène",
+      "effet": "Intelligence+Sagesse vs Goulet : perçoit et agit simultanément dans le physique et l'Umbra.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "YEUX DE LA CHOUETTE",
+      "categorie": "Universel",
+      "renomTotal": 1,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "gratuite",
+      "groupement": "—",
+      "duree": "une scène",
+      "effet": "Vision nocturne parfaite ; dés bonus (=Sagesse) contre l'obscurité surnaturelle.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "DÉVIATION DE LA FLÈCHE",
+      "categorie": "Universel",
+      "renomTotal": 4,
+      "renomType": "Honneur",
+      "cout": "1 test de Rage par adversaire supplémentaire",
+      "action": "gratuite",
+      "groupement": "Vigueur + Gloire",
+      "duree": "une scène",
+      "effet": "Dés bonus (=Honneur) pour esquiver un projectile sous forme crinos ; peut convertir la marge en bonus physique.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "ESPRIT DE LA MÊLÉE",
+      "categorie": "Universel",
+      "renomTotal": 4,
+      "renomType": "Gloire",
+      "cout": "1 test de Rage par adversaire supplémentaire",
+      "action": "gratuite",
+      "groupement": "—",
+      "duree": "une attaque",
+      "effet": "Attaque un nombre d'adversaires égal à sa Gloire en une fois, sans pénalité.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "SENS AFFÛTÉS",
+      "categorie": "Universel",
+      "renomTotal": 4,
+      "renomType": "Sagesse",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "—",
+      "duree": "une scène",
+      "effet": "Réduit la difficulté de tous ses jets de Vigilance de sa valeur de Sagesse, pour la scène.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "ADAPTATION CORPORELLE",
+      "categorie": "Universel",
+      "renomTotal": 7,
+      "renomType": "Gloire",
+      "cout": "1 test de Rage",
+      "action": "mineure",
+      "groupement": "Vigueur + Gloire",
+      "duree": "une scène",
+      "effet": "Vigueur+Gloire (diff.2) : redistribue des points entre attributs physiques (0-5) ; peut aussi permettre de se faufiler dans un espace très étroit.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "LANGAGE DES BÊTES",
+      "categorie": "Universel",
+      "renomTotal": 7,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Manipulation + Sagesse, Charisme +Sagesse",
+      "duree": "une scène",
+      "effet": "Manipulation/Charisme+Sagesse : parle et négocie librement avec un animal.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "CHANT DE L’ARAIGNÉE",
+      "categorie": "Ragabash",
+      "renomTotal": 2,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Résolution + Sagesse",
+      "duree": "une scène",
+      "effet": "Résolution+Sagesse : espionne une conversation à distance ; réussites = quantité d'infos captées.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "IGNORANCE BÉNIE",
+      "categorie": "Ragabash",
+      "renomTotal": 2,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "mineure",
+      "groupement": "—",
+      "duree": "une scène",
+      "effet": "Quasi invisible tant qu'il reste immobile et silencieux ; détection à difficulté +2+Sagesse.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "RICANEMENT DE LA CORNEILLE",
+      "categorie": "Ragabash",
+      "renomTotal": 2,
+      "renomType": "Honneur",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Manipulation + Honneur opposé à Sangfroid + Empathie",
+      "duree": "une scène ou jusqu’à ce que la cible résiste",
+      "effet": "Manipulation+Honneur vs Sang-froid+Empathie : inflige des dégâts de Volonté superficiels à distance sociale.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "ODEUR DE L’EAU VIVE",
+      "categorie": "Ragabash",
+      "renomTotal": 5,
+      "renomType": "Sagesse",
+      "cout": "aucun/1 point de Volonté",
+      "action": "mineure",
+      "groupement": "—",
+      "duree": "une scène",
+      "effet": "Ne laisse plus aucune trace physique ; dés bonus (=Sagesse) contre le pistage surnaturel.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "OUVERTURE DU SCEAU",
+      "categorie": "Ragabash",
+      "renomTotal": 5,
+      "renomType": "Honneur",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Manipulation + Honneur",
+      "duree": "—",
+      "effet": "Ouvre automatiquement serrures mécaniques ; Manipulation+Honneur pour serrures électroniques/magiques.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "POULS DE LA PROIE",
+      "categorie": "Ragabash",
+      "renomTotal": 5,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Intelligence + Sagesse",
+      "duree": "une session",
+      "effet": "Intelligence+Sagesse : piste une cible qui se cache (aucun jet contre une cible imprudente).",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "BÉNÉDICTION DE LUNA",
+      "categorie": "Ragabash",
+      "renomTotal": 8,
+      "renomType": "Sagesse",
+      "cout": "1 test de Rage + 1 point de Volonté",
+      "action": "complète",
+      "groupement": "—",
+      "duree": "une nuit",
+      "effet": "Convertit les dégâts d'argent en dégâts superficiels, à hauteur de sa Sagesse par source.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "MILLE FORMES",
+      "categorie": "Ragabash",
+      "renomTotal": 8,
+      "renomType": "Honneur",
+      "cout": "au moins 1 test de Rage",
+      "action": "mineure",
+      "groupement": "Dextérité + Gloire",
+      "duree": "",
+      "effet": "Dextérité+Gloire : prend l'apparence d'un animal ou d'un humain précis.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "PIE VOLEUSE",
+      "categorie": "Ragabash",
+      "renomTotal": 8,
+      "renomType": "Honneur",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Intelligence + Honneur",
+      "duree": "un tour par point de Volonté dépensé",
+      "effet": "Intelligence+Honneur (diff.=moitié du Renom total du pouvoir visé) : vole une capacité surnaturelle acquise (pas innée) déjà vue en action ; substitue son Honneur, entretien 1 Volonté/tour.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "PERCEPTION DES OMBRES",
+      "categorie": "Théurge",
+      "renomTotal": 2,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "gratuite",
+      "groupement": "Astuce + Sagesse",
+      "duree": "un tour",
+      "effet": "Astuce+Sagesse : détecte une présence surnaturelle proche, sans localisation précise.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "PIÈGE À ESPRIT",
+      "categorie": "Théurge",
+      "renomTotal": 2,
+      "renomType": "Honneur",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Astuce + Honneur contre Puissance",
+      "duree": "une scène",
+      "effet": "Astuce+Honneur vs Puissance : pénalise (-2 dés) les tentatives de marchandage/commandement d'un esprit.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "VISION D’AU-DELÀ",
+      "categorie": "Théurge",
+      "renomTotal": 2,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté ou aucun",
+      "action": "complète ou gratuite",
+      "groupement": "Intelligence + Sagesse",
+      "duree": "—",
+      "effet": "Intelligence+Sagesse : déclenche ou reçoit des visions donnant des indices sur l'histoire ou un danger.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "BANNISSEMENT D’ESPRIT",
+      "categorie": "Théurge",
+      "renomTotal": 5,
+      "renomType": "Gloire",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Résolution + Gloire opposé à Puissance",
+      "duree": "une scène",
+      "effet": "Résolution+Gloire vs Puissance : force un esprit possesseur à se retirer dans l'Umbra.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "FILIN UMBRAL",
+      "categorie": "Théurge",
+      "renomTotal": 5,
+      "renomType": "Sagesse",
+      "cout": "1 à 3 points de Volonté",
+      "action": "gratuite",
+      "groupement": "Résolution + Sagesse",
+      "duree": "jusqu’à la sortie de l’Umbra",
+      "effet": "Résolution+Sagesse : fil invisible pour retracer son chemin dans l'Umbra ; bonus d'orientation.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "PARLESPRIT",
+      "categorie": "Théurge",
+      "renomTotal": 5,
+      "renomType": "Sagesse",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Résolution + Honneur opposé à Puissance",
+      "duree": "une scène au mieux",
+      "effet": "Résolution+Sagesse : contact télépathique à distance avec une cible connue ou vue.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "RÉGRESSION SAUVAGE",
+      "categorie": "Théurge",
+      "renomTotal": 5,
+      "renomType": "Honneur",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Intelligence + Gloire opposé à Résolution",
+      "duree": "une scène",
+      "effet": "Charisme+Honneur vs Puissance : force un esprit à exécuter des ordres (rien d'autodestructeur).",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "DRAIN D’ESPRIT",
+      "categorie": "Théurge",
+      "renomTotal": 5,
+      "renomType": "Gloire",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Résolution + Gloire opposé à Puissance",
+      "duree": "—",
+      "effet": "Résolution+Gloire vs Puissance : soigne des dégâts de Volonté en drainant un esprit.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "CONVICTION ANCESTRALE",
+      "categorie": "Philodox",
+      "renomTotal": 2,
+      "renomType": "Honneur",
+      "cout": "1 point de Volonté",
+      "action": "gratuite",
+      "groupement": "—",
+      "duree": "une scène",
+      "effet": "Dés bonus (=Honneur) sur les jets de Persuasion visant d'autres Garous.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "ODEUR DE LA VRAIE FORME",
+      "categorie": "Philodox",
+      "renomTotal": 2,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "gratuite",
+      "groupement": "Astuce + Sagesse",
+      "duree": "—",
+      "effet": "Astuce+Sagesse : identifie la vraie nature d'une créature (Garou, Parent, etc.).",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "REPRÉSAILLES DU PORC-ÉPIC",
+      "categorie": "Philodox",
+      "renomTotal": 2,
+      "renomType": "Gloire",
+      "cout": "1 test de Rage",
+      "action": "gratuite",
+      "groupement": "—",
+      "duree": "—",
+      "effet": "Test de Rage : renvoie à l'attaquant en mêlée des dégâts superficiels égaux à sa Gloire.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "SINCÉRITÉ DE GAÏA",
+      "categorie": "Philodox",
+      "renomTotal": 2,
+      "renomType": "Gloire",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Charisme + Gloire opposé à Sang-froid",
+      "duree": "une question",
+      "effet": "Charisme+Gloire vs Sang-froid : force une cible à dire la vérité.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "ALLÉGEANCE DES BÊTES",
+      "categorie": "Philodox",
+      "renomTotal": 5,
+      "renomType": "Honneur",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Charisme + Honneur",
+      "duree": "jusqu’à la fin de l’effet",
+      "effet": "Charisme+Honneur (diff.3) : communique avec un animal et peut lui donner des ordres.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "COMMANDEMENT DE L’ASSEMBLÉE",
+      "categorie": "Philodox",
+      "renomTotal": 5,
+      "renomType": "Gloire",
+      "cout": "1 test de Rage",
+      "action": "gratuite",
+      "groupement": "—",
+      "duree": "une scène ou jusqu’à ce que l’effet se brise ou prenne",
+      "effet": "Dés bonus (=Gloire) sur les jets de Persuasion/Représentation face à un public.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "CROCS DU JUGEMENT",
+      "categorie": "Philodox",
+      "renomTotal": 5,
+      "renomType": "Honneur",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Résolution + Honneur",
+      "duree": "jusqu’à la mort de l’ennemi désigné ou la révocation",
+      "effet": "Résolution+Honneur : scelle un serment prêté en personne devant le philodox.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "ODEUR DU PASSÉ",
+      "categorie": "Philodox",
+      "renomTotal": 5,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Intelligence + Sagesse",
+      "duree": "un tour",
+      "effet": "Intelligence+Sagesse : perçoit les traces psychiques d'événements passés sur les lieux.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "FLÉAU DES PARJURES",
+      "categorie": "Philodox",
+      "renomTotal": 8,
+      "renomType": "Honneur",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "—",
+      "duree": "indéfinie ou jusqu'à ce que la promesse soit rompue",
+      "effet": "Scelle un serment prêté en personne ; le philodox sent immédiatement s'il est rompu et gagne des dés (=Honneur) pour traquer le parjure.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "GEAS",
+      "categorie": "Philodox",
+      "renomTotal": 8,
+      "renomType": "Gloire",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Manipulation + Gloire opposé à Sang-froid",
+      "duree": "jusqu’à la réussite de l’obligation, la fin de la scène ou",
+      "effet": "Manipulation+Gloire vs Sang-froid : impose un ordre contraignant à une cible.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "IMPOSITION DE LA VRAIE FORME",
+      "categorie": "Philodox",
+      "renomTotal": 8,
+      "renomType": "Honneur",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Manipulation + Honneur opposé à Vigueur",
+      "duree": "un nombre de tours égal à la marge de réussite, ou",
+      "effet": "Manipulation+Honneur vs Vigueur+Résolution : force une créature à reprendre sa forme naturelle.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "SENS DU DEVOIR",
+      "categorie": "Philodox",
+      "renomTotal": 8,
+      "renomType": "Honneur",
+      "cout": "1 test de Rage",
+      "action": "mineure",
+      "groupement": "Honneur",
+      "duree": "—",
+      "effet": "1 dé par point d'Honneur : soigne des dégâts de Volonté (1×session).",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "CHANT DE SÉRÉNITÉ",
+      "categorie": "Galliard",
+      "renomTotal": 2,
+      "renomType": "Honneur",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Sang-froid + Honneur",
+      "duree": "",
+      "effet": "Jet de don diff.3 : réduit la Rage des compagnons de meute à portée de voix.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "HURLEMENT DU RASSEMBLEMENT",
+      "categorie": "Galliard",
+      "renomTotal": 2,
+      "renomType": "Honneur",
+      "cout": "1 test de Rage",
+      "action": "mineure",
+      "groupement": "Charisme + Honneur",
+      "duree": "—",
+      "effet": "Charisme+Honneur (diff.2) : les Garous qui répondent au hurlement et rejoignent l'utilisateur soignent un niveau de dégâts de Volonté superficiels (1×/session, portée +100m par marge).",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "MAGNÉTISME ANIMAL",
+      "categorie": "Galliard",
+      "renomTotal": 2,
+      "renomType": "Gloire",
+      "cout": "1 test de Rage",
+      "action": "gratuite",
+      "groupement": "—",
+      "duree": "une scène",
+      "effet": "Ajoute des dés (=Gloire) à tout jet social contre une cible humaine, pour la scène.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "CHANT D’INSPIRATION",
+      "categorie": "Galliard",
+      "renomTotal": 2,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Manipulation + Sagesse",
+      "duree": "",
+      "effet": "Jet de don (diff.3, ou 2 si ≥2 points dans la compétence choisie) : la meute gagne +1 dé (ou +2 en victoire critique) sur une compétence sociale/mentale choisie.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "APPEL DES POSSÉDÉS",
+      "categorie": "Galliard",
+      "renomTotal": 5,
+      "renomType": "Honneur",
+      "cout": "1 point de Volonté",
+      "action": "mineure",
+      "groupement": "Sang-froid + Honneur opposé à Résolution",
+      "duree": "une scène",
+      "effet": "Sang-froid+Honneur vs Résolution+Empathie : attire les créatures possédées vers la source de l'appel.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "CHANT DE COURAGE",
+      "categorie": "Galliard",
+      "renomTotal": 5,
+      "renomType": "Honneur",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Charisme + Honneur",
+      "duree": "une scène",
+      "effet": "Jet de don diff.3 : les compagnons de meute à portée de voix peuvent relancer autant de dés qu'ils veulent en dépensant de la Volonté (au lieu de 3 max), 1×/session.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "YEUX DU COBRA",
+      "categorie": "Galliard",
+      "renomTotal": 5,
+      "renomType": "Gloire",
+      "cout": "1 point de Volonté",
+      "action": "mineure",
+      "groupement": "Charisme + Gloire opposé à Sang-froid",
+      "duree": "une scène ou jusqu’à la fin de l’effet, par exemple",
+      "effet": "Charisme+Gloire vs Sang-froid : hypnotise une cible qui s'approche du galliard, en transe.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "BRIS DE CHAÎNES",
+      "categorie": "Galliard",
+      "renomTotal": 8,
+      "renomType": "Gloire",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Résolution + Gloire",
+      "duree": "—",
+      "effet": "Jet de don variable : rompt un effet de contrôle mental ou de charme actif sur le sujet.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "CONTRE TOUTE ATTENTE",
+      "categorie": "Galliard",
+      "renomTotal": 8,
+      "renomType": "Honneur",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Gloire",
+      "duree": "—",
+      "effet": "Dés (=Honneur) lancés dès que la santé aggravée est pleine : chaque réussite soigne un niveau (1×session).",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "GRIFFES ACÉRÉES",
+      "categorie": "Ahroun",
+      "renomTotal": 2,
+      "renomType": "Gloire",
+      "cout": "aucun, hormis le coût de la métamorphose",
+      "action": "gratuite",
+      "groupement": "Dextérité + Gloire",
+      "duree": "—",
+      "effet": "Dextérité+Gloire lors du changement de forme : annule le malus d'action mineure de la métamorphose.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "INTERRUPTION DE LA FUITE DU LÂCHE",
+      "categorie": "Ahroun",
+      "renomTotal": 2,
+      "renomType": "Honneur",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Résolution + Honneur opposé à Sang-froid",
+      "duree": "une scène",
+      "effet": "Résolution+Honneur vs Sang-froid : réduit une cible fuyante à l'allure d'une marche.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "SENS DU DANGER",
+      "categorie": "Ahroun",
+      "renomTotal": 2,
+      "renomType": "Sagesse",
+      "cout": "—",
+      "action": "gratuite",
+      "groupement": "—",
+      "duree": "—",
+      "effet": "Ajoute des dés (=Sagesse) pour repérer un piège/embuscade/surprise, mais seulement si un échec le mettrait en danger immédiat (pas en fouille passive).",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "COLÈRE PRIMITIVE",
+      "categorie": "Ahroun",
+      "renomTotal": 5,
+      "renomType": "Gloire",
+      "cout": "—",
+      "action": "mineure",
+      "groupement": "Gloire",
+      "duree": "—",
+      "effet": "S'inflige 1 dégât aggravé pour gagner des points de Rage = réussites sur un jet de Gloire (1×session).",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "GRIFFES DU VENT",
+      "categorie": "Ahroun",
+      "renomTotal": 5,
+      "renomType": "Sagesse",
+      "cout": "1 test de Rage",
+      "action": "mineure",
+      "groupement": "Charisme + Honneur opposé à Sang-froid",
+      "duree": "une scène",
+      "effet": "Griffes ignorant les armures ordinaires ; jet de don pour toucher tous les adversaires à portée en une fois.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "VRAIE PEUR",
+      "categorie": "Ahroun",
+      "renomTotal": 5,
+      "renomType": "Gloire",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Charisme + Gloire opposé à Sang-froid",
+      "duree": "une scène",
+      "effet": "Charisme+Gloire vs Sang-froid : terrifie une cible à 5 m ; effet automatique sur humains/animaux ordinaires.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "ARMURE DE LUNA",
+      "categorie": "Ahroun",
+      "renomTotal": 8,
+      "renomType": "Honneur",
+      "cout": "1 point de Volonté",
+      "action": "mineure",
+      "groupement": "—",
+      "duree": "une scène",
+      "effet": "Convertit, par point d'Honneur, un niveau de dégâts aggravés de feu/argent en dégâts superficiels (sans les diviser ensuite).",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "GRIFFES D’ARGENT",
+      "categorie": "Ahroun",
+      "renomTotal": 8,
+      "renomType": "Honneur",
+      "cout": "aucun/1 point de Volonté",
+      "action": "gratuite/mineure",
+      "groupement": "—",
+      "duree": "une scène",
+      "effet": "Griffes en argent : dégâts aggravés aux autres Garous (gratuit sous crinos), mais 1 dégât aggravé/tour à soi-même et jet de Résolution+Honneur diff.3 chaque tour pour maintenir l'effet.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "BAISER D’HÉLIOS",
+      "categorie": "Ahroun",
+      "renomTotal": 8,
+      "renomType": "Gloire",
+      "cout": "1 test de Rage",
+      "action": "mineure",
+      "groupement": "—",
+      "duree": "une scène",
+      "effet": "Immunité aux dégâts de feu/chaleur pour la durée ; réduit les dégâts reçus de sa Gloire par tour.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "ÉCART COMBLÉ",
+      "categorie": "Ahroun",
+      "renomTotal": 8,
+      "renomType": "Gloire",
+      "cout": "aucun/1 point de Volonté",
+      "action": "gratuite/mineure",
+      "groupement": "—",
+      "duree": "une scène",
+      "effet": "Se téléporte jusqu'à un ennemi visible (3 m par point de Gloire) et peut attaquer dans le même tour.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "LANGAGE DU MONDE",
+      "categorie": "Arpenteurs silencieux",
+      "renomTotal": 3,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Intelligence + Sagesse",
+      "duree": "une scène",
+      "effet": "Intelligence+Sagesse : comprend une langue inconnue, difficulté selon sa rareté.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "MURMURES DU PASSAGE",
+      "categorie": "Arpenteurs silencieux",
+      "renomTotal": 3,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "mineure",
+      "groupement": "—",
+      "duree": "une scène",
+      "effet": "Rend inaudibles ses propres bruits et atténue les sons dans un rayon de 10 m.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "TROUVAILLE",
+      "categorie": "Arpenteurs silencieux",
+      "renomTotal": 3,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Astuce + Sagesse",
+      "duree": "une scène",
+      "effet": "Astuce+Sagesse : localise l'exemplaire le plus proche d'un objet ordinaire non-vivant (difficulté selon rareté/précision demandée).",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "FILIN UMBRAL",
+      "categorie": "Arpenteurs silencieux",
+      "renomTotal": 6,
+      "aliasDe": "théurge"
+    },
+    {
+      "nom": "FOUISSAGE",
+      "categorie": "Arpenteurs silencieux",
+      "renomTotal": 6,
+      "renomType": "Sagesse",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Force + Sagesse",
+      "duree": "une scène",
+      "effet": "Force+Sagesse : creuse la terre, 2 m par utilisation (+2 m par point de marge).",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "ODEUR DE L’EAU VIVE",
+      "categorie": "Arpenteurs silencieux",
+      "renomTotal": 6,
+      "aliasDe": "ragabash"
+    },
+    {
+      "nom": "CONTRE TOUTE ATTENTE",
+      "categorie": "Arpenteurs silencieux",
+      "renomTotal": 9,
+      "aliasDe": "galliard"
+    },
+    {
+      "nom": "ÉCART COMBLÉ",
+      "categorie": "Arpenteurs silencieux",
+      "renomTotal": 9,
+      "aliasDe": "ahroun"
+    },
+    {
+      "nom": "LA VOIE DORÉE",
+      "categorie": "Arpenteurs silencieux",
+      "renomTotal": 9,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "—",
+      "duree": "une scène",
+      "effet": "Dés bonus (=Sagesse) pour repérer et éviter les dangers/obstacles statiques d'une zone.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "SENS DU DEVOIR",
+      "categorie": "Arpenteurs silencieux",
+      "renomTotal": 9,
+      "aliasDe": "philodox"
+    },
+    {
+      "nom": "EXTINCTION",
+      "categorie": "Conseil fantôme",
+      "renomTotal": 3,
+      "renomType": "Sagesse",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "—",
+      "duree": "une scène",
+      "effet": "Éteint une source de lumière par point de Sagesse en vue ; pénalise les jets basés sur la vue à proximité.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "PRÉSAGES",
+      "categorie": "Conseil fantôme",
+      "renomTotal": 3,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Intelligence + Sagesse",
+      "duree": "une scène",
+      "effet": "Intelligence+Sagesse : perçoit à distance un lieu précis via un miroir/surface réfléchissante.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "SENS DU DANGER",
+      "categorie": "Conseil fantôme",
+      "renomTotal": 3,
+      "aliasDe": "ahroun"
+    },
+    {
+      "nom": "ÉTREINTE DU SERPENT",
+      "categorie": "Conseil fantôme",
+      "renomTotal": 6,
+      "renomType": "Sagesse",
+      "cout": "1 test de Rage",
+      "action": "mineure",
+      "groupement": "Astuce + Sagesse",
+      "duree": "une scène ou jusqu’à leur dissipation ou leur",
+      "effet": "Astuce+Sagesse : brouillard qui agrippe plusieurs cibles à 10 m ; peut diviser le groupement.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "MAINS DE LA TERRE",
+      "categorie": "Conseil fantôme",
+      "renomTotal": 6,
+      "renomType": "Sagesse",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Résolution + Sagesse, Astuce + Sagesse",
+      "duree": "une scène au maximum",
+      "effet": "Résolution/Astuce+Sagesse : déplace un objet à distance par télékinésie, un tour de concentration.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "PARLESPRIT",
+      "categorie": "Conseil fantôme",
+      "renomTotal": 6,
+      "aliasDe": "théurge"
+    },
+    {
+      "nom": "ASPECT VOILÉ",
+      "categorie": "Conseil fantôme",
+      "renomTotal": 9,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "—",
+      "duree": "un nombre de tours (ou une dizaine de secondes environ dans une scène plus longue) égal à la valeur de Sagesse du",
+      "effet": "Indétectable à la vue ou aux caméras tant qu'il garde une allure de marche.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "PIE VOLEUSE",
+      "categorie": "Ragabash",
+      "renomTotal": 9,
+      "aliasDe": "ragabash",
+      "renomType": "Honneur",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Intelligence + Honneur",
+      "duree": "un tour par point de Volonté dépensé",
+      "effet": "Intelligence+Honneur (diff.=moitié du Renom total du pouvoir visé) : vole une capacité surnaturelle acquise (pas innée) déjà vue en action ; substitue son Honneur, entretien 1 Volonté/tour.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "RANDONNÉE ONIRIQUE",
+      "categorie": "Conseil fantôme",
+      "renomTotal": 9,
+      "aliasDe": "galliard"
+    },
+    {
+      "nom": "INSTINCT DE MEUTE",
+      "categorie": "Crocs d'argent",
+      "renomTotal": 3,
+      "renomType": "Honneur",
+      "cout": "aucun/1 point de Volonté",
+      "action": "gratuite",
+      "groupement": "Sang-froid + Honneur",
+      "duree": "une scène",
+      "effet": "Perçoit en permanence l'état général de ses compagnons de meute ; Sang-froid+Honneur pour un détail précis.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "LA CONVENTION D’ARGENT",
+      "categorie": "Crocs d'argent",
+      "renomTotal": 3,
+      "renomType": "Honneur",
+      "cout": "1 test de Rage",
+      "action": "mineure",
+      "groupement": "—",
+      "duree": "une scène",
+      "effet": "Les esprits évitent d'attaquer le Garou ; ignore des dégâts par point d'Honneur chaque tour.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "SANG DE LA MEUTE",
+      "categorie": "Crocs d'argent",
+      "renomTotal": 6,
+      "renomType": "Honneur",
+      "cout": "1 test de Rage",
+      "action": "gratuite",
+      "groupement": "—",
+      "duree": "un tour",
+      "effet": "Transfère ses tests de Rage à un compagnon de meute, jusqu'à un nombre égal à son Honneur.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "UNITÉ DE LA MEUTE",
+      "categorie": "Crocs d'argent",
+      "renomTotal": 6,
+      "renomType": "Honneur",
+      "cout": "1 point de Volonté",
+      "action": "gratuite",
+      "groupement": "—",
+      "duree": "un tour",
+      "effet": "Dépense de la Volonté à la place d'un compagnon de meute, jusqu'à sa valeur d'Honneur.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "BÉNÉDICTION DE LUNA",
+      "categorie": "Crocs d'argent",
+      "renomTotal": 9,
+      "aliasDe": "ragabash"
+    },
+    {
+      "nom": "GRIFFES D’ARGENT",
+      "categorie": "Crocs d'argent",
+      "renomTotal": 9,
+      "aliasDe": "ahroun"
+    },
+    {
+      "nom": "VENGEUR DE LUNA",
+      "categorie": "Crocs d'argent",
+      "renomTotal": 9,
+      "renomType": "Honneur",
+      "cout": "1 test de Rage",
+      "action": "gratuite",
+      "groupement": "—",
+      "duree": "une scène",
+      "effet": "En combat, +1 dé (attaque/défense) par membre de meute Affaibli, +2 par membre mourant, plafonné à sa valeur d'Honneur.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "CARESSE DE LA MÈRE",
+      "categorie": "Enfants de Gaïa",
+      "renomTotal": 3,
+      "aliasDe": "théurge"
+    },
+    {
+      "nom": "CHANT DE SÉRÉNITÉ",
+      "categorie": "Enfants de Gaïa",
+      "renomTotal": 3,
+      "aliasDe": "galliard"
+    },
+    {
+      "nom": "ODEUR FRATERNELLE",
+      "categorie": "Enfants de Gaïa",
+      "renomTotal": 3,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "—",
+      "duree": "une scène",
+      "effet": "Passe inaperçu dans un groupe étranger tant qu'il adopte une forme adaptée à la foule.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "APAISEMENT DE LA FUREUR BESTIALE",
+      "categorie": "Enfants de Gaïa",
+      "renomTotal": 6,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Sang-froid + Sagesse",
+      "duree": "—",
+      "effet": "Sang-froid+Sagesse (diff.=Rage de la cible) : sort une cible de frénésie, 1 pt de Volonté.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "PRÉSENCE DE VIE",
+      "categorie": "Enfants de Gaïa",
+      "renomTotal": 6,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Intelligence + Sagesse",
+      "duree": "une scène",
+      "effet": "Perçoit automatiquement toute forme de vie ordinaire ou surnaturelle dans une zone de type maison.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "OUVERTURE DU SCEAU",
+      "categorie": "Furies noires",
+      "renomTotal": null,
+      "aliasDe": "ragabash"
+    },
+    {
+      "nom": "ARMURE DE LUNA",
+      "categorie": "Furies noires",
+      "renomTotal": 9,
+      "aliasDe": "ahroun"
+    },
+    {
+      "nom": "PARTAGE DE LA DOULEUR",
+      "categorie": "Furies noires",
+      "renomTotal": 9,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Résolution + Gloire",
+      "duree": "une scène",
+      "effet": "Répartit les dégâts subis par un membre de meute désigné sur le reste du groupe.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "CICATRICE DE KALI",
+      "categorie": "Furies noires",
+      "renomTotal": 6,
+      "renomType": "Gloire",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "—",
+      "duree": "la prochaine attaque de Bagarre ou de Mêlée, ou une",
+      "effet": "Ajoute sa Gloire aux dégâts d'une attaque si celle-ci achève complètement la cible.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "DARDS DE LA GUÊPE",
+      "categorie": "Furies noires",
+      "renomTotal": 6,
+      "renomType": "Gloire",
+      "cout": "—",
+      "action": "complète",
+      "groupement": "Dextérité + Gloire",
+      "duree": "—",
+      "effet": "Dextérité+Gloire : attaque à distance avec les griffes (ou griffes improvisées si la forme n'en a pas).",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "ASPECT DE GORGONE",
+      "categorie": "Furies noires",
+      "renomTotal": 9,
+      "renomType": "Gloire",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Charisme + Gloire opposé à Astuce",
+      "duree": "une scène",
+      "effet": "Charisme+Gloire vs Astuce+Occultisme : pétrifie sur place quiconque ne détourne pas le regard.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "BRIS DE CHAÎNES",
+      "categorie": "Furies noires",
+      "renomTotal": 9,
+      "aliasDe": "galliard"
+    },
+    {
+      "nom": "CORPS D’AVORTON",
+      "categorie": "Furies noires",
+      "renomTotal": 9,
+      "aliasDe": "ragabash"
+    },
+    {
+      "nom": "DRAIN D’ESPRIT",
+      "categorie": "Furies noires",
+      "renomTotal": 9,
+      "aliasDe": "théurge"
+    },
+    {
+      "nom": "BRASSIN BÉNI",
+      "categorie": "Gardiens du grand cerf",
+      "renomTotal": 3,
+      "renomType": "Gloire",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "—",
+      "duree": "une session au maximum",
+      "effet": "Bénit un liquide : quiconque en boit gagne des dés (=Gloire) pour résister à la peur/effets mentaux.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "FRONTIÈRE SACRÉE",
+      "categorie": "Gardiens du grand cerf",
+      "renomTotal": 3,
+      "renomType": "Gloire",
+      "cout": "aucun",
+      "action": "complète",
+      "groupement": "—",
+      "duree": "un nombre de nuits égal à la valeur de Gloire de",
+      "effet": "Trace une frontière (10 m par point de Gloire) ; averti dès qu'elle est franchie.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "BAISER D’HÉLIOS",
+      "categorie": "Gardiens du grand cerf",
+      "renomTotal": 9,
+      "aliasDe": "ahroun"
+    },
+    {
+      "nom": "BARRIÈRE VIVANTE",
+      "categorie": "Gardiens du grand cerf",
+      "renomTotal": 9,
+      "aliasDe": "théurge"
+    },
+    {
+      "nom": "LE BOIS VIVANT",
+      "categorie": "Gardiens du grand cerf",
+      "renomTotal": 9,
+      "renomType": "Gloire",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Manipulation + Gloire",
+      "duree": "une scène",
+      "effet": "La végétation proche attaque quiconque agresse le Garou (1×/tour) : Manipulation+Gloire avec des arbres, Gloire seule avec de petites plantes ; inutile sans végétation.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "CHANT D’INSPIRATION",
+      "categorie": "Gardiens du grand cerf",
+      "renomTotal": 6,
+      "aliasDe": "galliard"
+    },
+    {
+      "nom": "DOMINATION TERRITORIALE",
+      "categorie": "Gardiens du grand cerf",
+      "renomTotal": 6,
+      "renomType": "Gloire",
+      "cout": "1 test de Rage",
+      "action": "gratuite",
+      "groupement": "Manipulation + Gloire",
+      "duree": "une scène",
+      "effet": "Sous la pleine lune, lie son esprit à un territoire marqué en au moins 5 points.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "REGARD DE BALOR",
+      "categorie": "Gardiens du grand cerf",
+      "renomTotal": 6,
+      "renomType": "Gloire",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Charisme + Gloire opposé à Sang-froid",
+      "duree": "une scène",
+      "effet": "Charisme+Gloire vs Sang-froid+Occultisme : douleur qui retire 2 dés à tous les jets de la cible.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "CHANT DE RAGE",
+      "categorie": "Griffes rouges",
+      "renomTotal": 3,
+      "aliasDe": "galliard"
+    },
+    {
+      "nom": "DÉCOMPOSITION",
+      "categorie": "Griffes rouges",
+      "renomTotal": 3,
+      "renomType": "Honneur",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Résolution + Honneur",
+      "duree": "—",
+      "effet": "Referme les plaies d'un cadavre et efface les traces de la cause du décès.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "CROCS DU JUGEMENT",
+      "categorie": "Griffes rouges",
+      "renomTotal": 6,
+      "aliasDe": "philodox"
+    },
+    {
+      "nom": "GRIFFES ACÉRÉES",
+      "categorie": "Griffes rouges",
+      "renomTotal": 6,
+      "aliasDe": "ahroun"
+    },
+    {
+      "nom": "TUEUR CACHÉ",
+      "categorie": "Griffes rouges",
+      "renomTotal": 6,
+      "renomType": "Honneur",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "—",
+      "duree": "une scène au maximum",
+      "effet": "Force tout ce qui vole bas dans un rayon de 100 m à se poser (sous peine de s'écraser).",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "SABLES MOUVANTS",
+      "categorie": "Griffes rouges",
+      "renomTotal": 6,
+      "renomType": "Honneur",
+      "cout": "1 point de Volonté",
+      "action": "complète/mineure",
+      "groupement": "Intelligence + Honneur",
+      "duree": "une scène",
+      "effet": "Transforme une zone au sol en piège engluant qui ralentit et pénalise la défense physique.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "BOUCLIER DU KAOS",
+      "categorie": "Griffes rouges",
+      "renomTotal": 9,
+      "renomType": "Honneur",
+      "cout": "1 point de Volonté",
+      "action": "mineure",
+      "groupement": "—",
+      "duree": "indéfinie",
+      "effet": "Immunité partielle contre les armes ordinaires tant que le don reste actif.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "MAGNÉTISME ANIMAL",
+      "categorie": "Griffes rouges",
+      "renomTotal": 9,
+      "aliasDe": "galliard"
+    },
+    {
+      "nom": "SINCÉRITÉ DE GAÏA",
+      "categorie": "Griffes rouges",
+      "renomTotal": 9,
+      "aliasDe": "philodox"
+    },
+    {
+      "nom": "GRONDEMENT DE DÉFI",
+      "categorie": "Griffes rouges",
+      "renomTotal": 6,
+      "aliasDe": "ahroun"
+    },
+    {
+      "nom": "MILLE FORMES",
+      "categorie": "Griffes rouges",
+      "renomTotal": 6,
+      "aliasDe": "ragabash"
+    },
+    {
+      "nom": "RÉGRESSION SAUVAGE",
+      "categorie": "Griffes rouges",
+      "renomTotal": 6,
+      "aliasDe": "théurge"
+    },
+    {
+      "nom": "CHANT DE L’ARAIGNÉE",
+      "categorie": "Marcheurs sur verre",
+      "renomTotal": 3,
+      "aliasDe": "ragabash"
+    },
+    {
+      "nom": "ENTREPEAU",
+      "categorie": "Marcheurs sur verre",
+      "renomTotal": 3,
+      "renomType": "Sagesse",
+      "cout": "au moins 1 test de Rage",
+      "action": "complète",
+      "groupement": "Résolution + Sagesse",
+      "duree": "une scène/un tour par point de marge",
+      "effet": "Résolution+Sagesse : tatoue un objet sur sa peau pour le stocker/transporter sans le porter.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "POIGNE D’AU-DELÀ",
+      "categorie": "Marcheurs sur verre",
+      "renomTotal": 3,
+      "aliasDe": "théurge"
+    },
+    {
+      "nom": "RÉCUPÉRATION DE DONNÉES",
+      "categorie": "Marcheurs sur verre",
+      "renomTotal": 9,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Intelligence + Sagesse",
+      "duree": "jusqu’à une scène",
+      "effet": "Intelligence+Sagesse : lit des données perdues/endommagées sur un support numérique ou papier.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "DOPPELGÄNGER",
+      "categorie": "Rongeurs d'os",
+      "renomTotal": null,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Manipulation + Sagesse",
+      "duree": "une scène",
+      "effet": "Manipulation+Sagesse (diff.3) : copie l'apparence d'un visage connu ; la marge aide à l'imitation sociale.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "FÉTIDITÉ",
+      "categorie": "Rongeurs d'os",
+      "renomTotal": 3,
+      "renomType": "Honneur",
+      "cout": "1 test de Rage",
+      "action": "mineure",
+      "groupement": "—",
+      "duree": "une scène",
+      "effet": "Puanteur qui repousse (Sang-froid+Survie vs Vigueur+Honneur) toute créature dotée d'odorat, sauf en combat.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "IGNORANCE BÉNIE",
+      "categorie": "Rongeurs d'os",
+      "renomTotal": 3,
+      "aliasDe": "ragabash"
+    },
+    {
+      "nom": "VISION D’AU-DELÀ",
+      "categorie": "Rongeurs d'os",
+      "renomTotal": 3,
+      "aliasDe": "théurge"
+    },
+    {
+      "nom": "ODEUR DU PASSÉ",
+      "categorie": "Rongeurs d'os",
+      "renomTotal": 6,
+      "aliasDe": "philodox"
+    },
+    {
+      "nom": "RUMEURS DE LA RUE",
+      "categorie": "Rongeurs d'os",
+      "renomTotal": 6,
+      "renomType": "Honneur",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Résolution + Honneur",
+      "duree": "une scène",
+      "effet": "Résolution+Honneur : écoute à distance une conversation dans la rue, selon l'affluence.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "UN VISAGE DANS LA FOULE",
+      "categorie": "Rongeurs d'os",
+      "renomTotal": 6,
+      "renomType": "Honneur",
+      "cout": "1 point de Volonté",
+      "action": "mineure",
+      "groupement": "—",
+      "duree": "",
+      "effet": "Sème ses poursuivants en se fondant dans une foule (difficulté de suivi +Honneur).",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "ENTRE LES FISSURES",
+      "categorie": "Rongeurs d'os",
+      "renomTotal": 9,
+      "renomType": "Honneur",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "—",
+      "duree": "un tour",
+      "effet": "Se glisse dans une fissure et ressort d'une autre un tour plus tard.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "TROMPE-LA-MORT",
+      "categorie": "Rongeurs d'os",
+      "renomTotal": 9,
+      "aliasDe": "galliard"
+    },
+    {
+      "nom": "UN MILLIER D’YEUX",
+      "categorie": "Rongeurs d'os",
+      "renomTotal": 9,
+      "renomType": "Honneur",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Astuce + Honneur",
+      "duree": "une scène",
+      "effet": "Astuce+Honneur : emprunte les sens des animaux proches pour observer une zone.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "DÉFAUT FATAL",
+      "categorie": "Seigneurs de l'ombre",
+      "renomTotal": 3,
+      "renomType": "Gloire",
+      "cout": "1 test de Rage",
+      "action": "mineure",
+      "groupement": "—",
+      "duree": "une scène",
+      "effet": "Intelligence+Gloire vs Sang-froid+Subterfuge : après étude, révèle une faiblesque exploitable de la cible.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "COUP DE TONNERRE",
+      "categorie": "Seigneurs de l'ombre",
+      "renomTotal": 6,
+      "renomType": "Gloire",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Force + Gloire opposé à Vigueur + Astuce",
+      "duree": "un tour",
+      "effet": "Force+Gloire vs Vigueur+Astuce (rayon 20m) : renverse quiconque échoue ; les autres subissent -2 dés à toute action (hors défense), sauf victoire critique.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "VRAIE PEUR",
+      "categorie": "Seigneurs de l'ombre",
+      "renomTotal": 6,
+      "aliasDe": "ahroun"
+    },
+    {
+      "nom": "YEUX DU COBRA",
+      "categorie": "Seigneurs de l'ombre",
+      "renomTotal": 6,
+      "aliasDe": "galliard"
+    },
+    {
+      "nom": "CONDAMNÉ AU PELOTON",
+      "categorie": "Seigneurs de l'ombre",
+      "renomTotal": 9,
+      "renomType": "Gloire",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Force + Gloire opposé à Vigueur + Astuce",
+      "duree": "un tour",
+      "effet": "Force+Gloire vs Vigueur+Astuce (par contact) : la cible perd ses protections contre les tirs.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "GEAS",
+      "categorie": "Seigneurs de l'ombre",
+      "renomTotal": 9,
+      "aliasDe": "philodox"
+    },
+    {
+      "nom": "CAMOUFLAGE",
+      "categorie": "Traqueurs des tempêtes",
+      "renomTotal": 3,
+      "renomType": "Honneur",
+      "cout": "aucun/1 point de Volonté",
+      "action": "gratuite/complète",
+      "groupement": "—",
+      "duree": "une scène",
+      "effet": "Rend plus difficile à repérer à vue (+Honneur) ; extensible à la meute en un tour (1 pt Volonté).",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "LACÉRATIONS DU VENT",
+      "categorie": "Traqueurs des tempêtes",
+      "renomTotal": 3,
+      "renomType": "Honneur",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Résolution + Honneur opposé à Vigueur + Survie ou Dextérité + Athlétisme",
+      "duree": "un nombre de tours égal à la marge de réussite",
+      "effet": "Bourrasque glaciale sur un groupe à 20m : -2 dés aux prochaines attaques physiques des cibles qui échouent, ou renverse une cible isolée (Dextérité+Athlétisme pour résister).",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "POULS DE LA PROIE",
+      "categorie": "Traqueurs des tempêtes",
+      "renomTotal": 3,
+      "aliasDe": "ragabash"
+    },
+    {
+      "nom": "FLÉAU DES PARJURES",
+      "categorie": "Traqueurs des tempêtes",
+      "renomTotal": 9,
+      "aliasDe": "philodox"
+    },
+    {
+      "nom": "GRIFFES DE LA MORT GLACÉE",
+      "categorie": "Traqueurs des tempêtes",
+      "renomTotal": 9,
+      "renomType": "Honneur",
+      "cout": "aucun/1 test de Rage",
+      "action": "gratuite/mineure",
+      "groupement": "Astuce + Honneur opposé à Vigueur + Survie",
+      "duree": "une scène",
+      "effet": "Astuce+Honneur vs Vigueur+Survie : la première griffure gèle et ralentit la cible.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "SANG DES ÉTENDUES DÉSOLÉES",
+      "categorie": "Traqueurs des tempêtes",
+      "renomTotal": 9,
+      "renomType": "Honneur",
+      "cout": "aucun",
+      "action": "complète",
+      "groupement": "—",
+      "duree": "—",
+      "effet": "Dés bonus (=Honneur) pour échapper à la surveillance électronique (caméras, capteurs).",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "CHANT DE RAGE",
+      "categorie": "Galliard",
+      "renomTotal": 2,
+      "renomType": "Gloire",
+      "cout": "1 test de Rage",
+      "action": "complète",
+      "groupement": "Charisme + Gloire",
+      "duree": "—",
+      "effet": "Jet de don diff.3 : les compagnons de meute à portée de voix gagnent 1 point de Rage (2 en victoire critique), 1×/session.",
+      "effetIncomplet": false
+    },
+    {
+      "nom": "LULLABY",
+      "categorie": "Galliard",
+      "renomTotal": 2,
+      "renomType": "Sagesse",
+      "cout": "1 point de Volonté",
+      "action": "complète",
+      "groupement": "Sang-froid + Sagesse",
+      "duree": "jusqu'au réveil ou à la fin de la scène",
+      "effet": "Sang-froid+Sagesse vs Astuce+Résolution (cible capable de dormir, à portée de voix) : la cible s'endort profondément ; les bruits la réveillent normalement, sauf victoire critique (seules les blessures la réveillent). Une cible surnaturelle résiste en dépensant 1 Volonté et se réveille si menacée.",
+      "effetIncomplet": false
+    }
+  ],
+  "RITES": [
+    {
+      "nom": "Rite de Conjuration",
+      "groupement": "Honneur + Occultisme",
+      "effet": "Purifie une personne, un lieu ou un objet possédé ; chasse les esprits présents."
+    },
+    {
+      "nom": "Rite de Rage",
+      "groupement": "Gloire + Intimidation",
+      "effet": "Attise la Rage de la meute avant l'action ; victoire = +1 Rage par participant."
+    },
+    {
+      "nom": "Rite des Archives négligées",
+      "groupement": "Sagesse + Investigation",
+      "effet": "Brouille durablement les traces administratives/informatiques des participants."
+    },
+    {
+      "nom": "Rite de Tranquillité",
+      "groupement": "Sagesse + Représentation",
+      "effet": "Apaise la meute ; victoire = -1 Rage par participant, sans dégâts."
+    },
+    {
+      "nom": "Rite de Contrition",
+      "groupement": "Honneur + Étiquette",
+      "effet": "Rachat auprès d'un esprit offensé ou allègement d'une mortification."
+    },
+    {
+      "nom": "Rite du Caern vivant",
+      "groupement": "Sagesse + Artisanat",
+      "effet": "Entretien mensuel d'un caern ; échec répété fait baisser sa valeur de Caern."
+    },
+    {
+      "nom": "Rite de Consécration",
+      "groupement": "—",
+      "effet": "Lie une tenue au Garou : elle survit aux changements de forme sans être déchirée."
+    },
+    {
+      "nom": "Rite du Passage dans l’ombre",
+      "groupement": "Renom + Occultisme",
+      "effet": "Ouvre un passage temporaire entre le monde physique et l'Umbra pour toute la meute."
+    },
+    {
+      "nom": "Rite de la Quête des lignées",
+      "groupement": "Sagesse + Investigation",
+      "effet": "Traque à l'odeur un membre de la Parentèle proche de son Premier Changement."
+    },
+    {
+      "nom": "Rite d’Invocation d’esprit",
+      "groupement": "Honneur + Persuasion (opposé)",
+      "effet": "Convoque un esprit absent ou récalcitrant, sans garantie de coopération."
+    },
+    {
+      "nom": "Rite du Lien",
+      "groupement": "Gloire + Occultisme (opposé)",
+      "effet": "Lie un esprit à un objet, un lieu ou une personne pour une durée limitée."
+    },
+    {
+      "nom": "Rite d’Opprobre",
+      "groupement": "—",
+      "effet": "Châtiment social sévère : aggrave la mortification d'un Garou fautif jusqu'à repentance."
+    },
+    {
+      "nom": "Rite de Patronage",
+      "groupement": "Renom + Étiquette",
+      "effet": "La meute adopte (ou change) un esprit tutélaire commun et ses faveurs."
+    },
+    {
+      "nom": "Rite de Célébration",
+      "groupement": "Honneur + Représentation",
+      "effet": "Festivités qui resserrent les liens de meute (Honneur+Représentation). Réalisable après une victoire : restaure de la Volonté à tous les membres, une fois par scénario."
+    },
+    {
+      "nom": "Rite de Création de caern",
+      "groupement": "Sagesse + Artisanat",
+      "effet": "Éveille un nouveau caern ou augmente la valeur de Caern d'un site existant."
+    },
+    {
+      "nom": "Rite de la Renaissance du loup",
+      "groupement": "Renom + Commandement",
+      "effet": "La meute sacrifie de la Rage pour ramener un membre qui a perdu le loup."
+    },
+    {
+      "nom": "Rite du Vallon voilé",
+      "groupement": "Sagesse + Artisanat",
+      "effet": "Dissimule un caern aux regards indiscrets pendant un mois lunaire."
+    },
+    {
+      "nom": "Rite des Murmures champêtres",
+      "groupement": "Sagesse + Survie",
+      "effet": "Transforme les environs d'un caern en système de surveillance naturel."
+    },
+    {
+      "nom": "Rite de Passage",
+      "groupement": "— (social)",
+      "effet": "Épreuve initiatique qui confère officiellement le statut de Garou à un Parent."
+    },
+    {
+      "nom": "Rite de Satire",
+      "groupement": "— (social)",
+      "effet": "Moquerie publique et ritualisée d'un Garou fautif ; avertissement avant l'Opprobre."
+    },
+    {
+      "nom": "Rite d’Accomplissement",
+      "groupement": "— (social)",
+      "effet": "Célèbre publiquement les exploits et le statut d'un Garou."
+    },
+    {
+      "nom": "Veillée pour les défunts",
+      "groupement": "— (social)",
+      "effet": "Rend hommage à un Garou récemment décédé."
+    },
+    {
+      "nom": "Rite du Loup d’hiver",
+      "groupement": "— (social)",
+      "effet": "Adieu solennel d'un Garou trop âgé ou blessé qui choisit de mettre fin à ses jours."
+    }
+  ],
+  "ATOUTS": [
+    {
+      "nom": "Abri camouflé",
+      "groupe": "Abri",
+      "cout": "••",
+      "effet": "-2 dés à qui tente de localiser votre refuge et les personnes qui y séjournent."
+    },
+    {
+      "nom": "Abri sécurisé",
+      "groupe": "Abri",
+      "cout": "••",
+      "effet": "+2 dés pour contrer ou repérer une tentative d'intrusion dans votre refuge (cumulable avec Camouflé)."
+    },
+    {
+      "nom": "Chien-loup",
+      "groupe": "Apparence",
+      "cout": "•",
+      "effet": "Sous forme lupus, passe pour un chien plutôt qu'un loup aux yeux d'un observateur humain."
+    },
+    {
+      "nom": "Beau",
+      "groupe": "Apparence",
+      "cout": "••",
+      "effet": "+1 dé à tous les jets sociaux influencés par l'apparence."
+    },
+    {
+      "nom": "Splendide",
+      "groupe": "Apparence",
+      "cout": "••••",
+      "effet": "+2 dés à tous les jets sociaux influencés par l'apparence."
+    },
+    {
+      "nom": "Accès à un caern",
+      "groupe": "Caern",
+      "cout": "•",
+      "effet": "Usage libre d'un caern précis appartenant à un autre sept, sans nuire à ses propriétaires."
+    },
+    {
+      "nom": "Caern éveillé",
+      "groupe": "Caern",
+      "cout": "•••••",
+      "effet": "+1 à la valeur de Caern du premier caern que vous rejoignez ou découvrez."
+    },
+    {
+      "nom": "Affinité avec la lune",
+      "groupe": "Conditions surnaturelles",
+      "cout": "•",
+      "effet": "1er hurlement à la lune de la nuit : retire un niveau de dégâts superficiels de Volonté."
+    },
+    {
+      "nom": "Rage lunaire",
+      "groupe": "Conditions surnaturelles",
+      "cout": "•••",
+      "effet": "1er hurlement à la lune de la nuit : gagne un niveau de Rage supplémentaire."
+    },
+    {
+      "nom": "Emploi stable",
+      "groupe": "Emploi",
+      "cout": "•",
+      "effet": "+1 dé (Subterfuge, Persuasion...) pour justifier ses allées-venues via son travail."
+    },
+    {
+      "nom": "Soutien des collègues",
+      "groupe": "Emploi",
+      "cout": "••",
+      "effet": "+2 dés : des collègues corroborent activement l'alibi professionnel."
+    },
+    {
+      "nom": "Linguistique",
+      "groupe": "Linguistique",
+      "cout": "1+ par langue",
+      "effet": "Chaque point = 1 langue supplémentaire lue/écrite/parlée couramment."
+    },
+    {
+      "nom": "Fantôme",
+      "groupe": "Masque (nécessite Masque ••)",
+      "cout": "•",
+      "effet": "Un tiers haut placé a effacé toute existence administrative officielle du personnage."
+    },
+    {
+      "nom": "Costumier",
+      "groupe": "Masque (nécessite Masque ••)",
+      "cout": "•",
+      "effet": "Peut créer (3j/point) ou obtenir (1j/point, contrepartie) des Masques pour d'autres."
+    }
+  ],
+  "HISTORIQUES": [
+    {
+      "nom": "Alliés",
+      "type": "historique",
+      "cout": "1-6 (cumulable)",
+      "effet": "Personnes qui vous soutiennent, hors meute. Valeur = Efficacité+Fiabilité. Handicap opposé : Ennemis / Harceleur."
+    },
+    {
+      "nom": "Contacts",
+      "type": "historique",
+      "cout": "1-3",
+      "effet": "Sources d'information selon leur accès : anecdotique, confidentiel, ou classifié/gouvernemental."
+    },
+    {
+      "nom": "Masque",
+      "type": "historique",
+      "cout": "1-2",
+      "effet": "Fausse identité. • Résiste à la police locale. •• Résiste au FBI/Interpol ; débloque Fantôme et Costumier (1pt chacun)."
+    },
+    {
+      "nom": "Mentor",
+      "type": "historique",
+      "cout": "1-5",
+      "effet": "Un Garou/une meute plus expérimentée qui conseille et aide ponctuellement. Handicap opposé : Adversaire."
+    },
+    {
+      "nom": "Pacte avec un esprit",
+      "type": "historique",
+      "cout": "1-5",
+      "effet": "Esprit allié invocable, de Puissance 1 à 5 ; peut être Compagnon (suit partout) ou avoir un Hôte physique."
+    },
+    {
+      "nom": "Renommée",
+      "type": "historique",
+      "cout": "1-5",
+      "effet": "Notoriété publique : chaque point réduit de 1 la difficulté des jets sociaux face à ses admirateurs. Handicaps : Infamie, Sombre secret, Partenaire tristement célèbre."
+    },
+    {
+      "nom": "Ressources",
+      "type": "historique",
+      "cout": "1-5",
+      "effet": "1×/session, ajoute des dés (=valeur) à un groupement pertinent (achat, corruption, etc.). Handicap : Indigent."
+    },
+    {
+      "nom": "Saga",
+      "type": "historique",
+      "cout": "variable",
+      "effet": "Lien avec une faction/trame majeure de la société garou ; chaque niveau s'achète indépendamment (voir annexe Sagas)."
+    },
+    {
+      "nom": "Talisman",
+      "type": "historique",
+      "cout": "variable",
+      "effet": "Un objet mystique personnel (klaive, piège à esprit, amulette...), créé avec le conteur ou choisi dans la liste des Talismans."
+    },
+    {
+      "nom": "Compagnon",
+      "groupe": "Pacte avec un esprit",
+      "cout": "••",
+      "effet": "L'esprit peut accompagner le Garou partout (sauf barrière spirituelle) ; sans Hôte, ne communique quque dans l'Umbra ou via les Sens penumbraux."
+    },
+    {
+      "nom": "Hôte",
+      "groupe": "Pacte avec un esprit",
+      "cout": "•",
+      "effet": "L'esprit possède en permanence un corps hôte (animal, ou objet à motif récurrent comme un arbre/écran), lui permettant d'interagir avec le monde physique."
+    }
+  ],
+  "HANDICAPS": [
+    {
+      "nom": "Laid",
+      "groupe": "Apparence",
+      "cout": "•",
+      "effet": "-1 dé à tous les jets sociaux influencés par l'apparence."
+    },
+    {
+      "nom": "Repoussant",
+      "groupe": "Apparence",
+      "cout": "••",
+      "effet": "-2 dés à tous les jets sociaux influencés par l'apparence."
+    },
+    {
+      "nom": "Paria du caern",
+      "groupe": "Caern",
+      "cout": "•",
+      "effet": "Mal accueilli dans les caerns du territoire ; doit ruser ou prendre des risques pour y accéder."
+    },
+    {
+      "nom": "Fléau mythique",
+      "groupe": "Conditions surnaturelles",
+      "cout": "• (par fléau choisi)",
+      "effet": "Subit des dégâts aggravés au contact d'un fléau folklorique choisi (eau bénite, arme de croyant, pierre de lune...)."
+    },
+    {
+      "nom": "Obstacle mythique",
+      "groupe": "Conditions surnaturelles",
+      "cout": "• (par obstacle choisi)",
+      "effet": "Doit s'éloigner ou dépenser 1 Volonté pour franchir un obstacle mythique choisi (aconit, symbole sacré, argent brandi...)."
+    },
+    {
+      "nom": "Signe mythique",
+      "groupe": "Conditions surnaturelles",
+      "cout": "• (par signe choisi)",
+      "effet": "-1 dé aux jets sociaux (hors Intimidation) une fois qu'on remarque le signe inquiétant qui l'accompagne."
+    },
+    {
+      "nom": "Malédiction de vieillesse",
+      "groupe": "Conditions surnaturelles",
+      "cout": "••",
+      "effet": "Vieillit anormalement vite : une case de moins sur la jauge de Santé."
+    },
+    {
+      "nom": "Esclave de la lune",
+      "groupe": "Conditions surnaturelles",
+      "cout": "••",
+      "effet": "Doit immédiatement passer en forme Glabro ou Hispo à la 1ère vue de la lune chaque nuit (test de Rage)."
+    },
+    {
+      "nom": "Illettré",
+      "groupe": "Linguistique",
+      "cout": "••",
+      "effet": "Ne sait ni lire ni écrire : Érudition et Sciences plafonnées à 1, pas de spécialités « modernes »."
+    },
+    {
+      "nom": "Addiction",
+      "groupe": "Toxicomanie",
+      "cout": "•",
+      "effet": "-1 dé à tous les groupements sans consommation récente (sauf pour s'en procurer)."
+    },
+    {
+      "nom": "Addiction lourde",
+      "groupe": "Toxicomanie",
+      "cout": "••",
+      "effet": "-2 dés à tous les groupements sans consommation récente (sauf pour s'en procurer)."
+    },
+    {
+      "nom": "Harceleur",
+      "groupe": "Alliés",
+      "cout": "•",
+      "effet": "Attire un individu obsédé, envahissant, potentiellement dangereux ; remplacé s'il disparaît."
+    },
+    {
+      "nom": "Personne d'intérêt",
+      "groupe": "Masque",
+      "cout": "••",
+      "effet": "Fiché comme suspect de terrorisme dans plusieurs bases de données gouvernementales."
+    },
+    {
+      "nom": "Erreurs en série",
+      "groupe": "Masque",
+      "cout": "•",
+      "effet": "Des erreurs administratives compromettantes traînent à son sujet (mort officiellement, liste de surveillance...)."
+    },
+    {
+      "nom": "Clause du pacte",
+      "groupe": "Pacte avec un esprit",
+      "cout": "•",
+      "effet": "L'esprit impose une obligation/un interdit ; la rompre le rend courroucé jusqu'à contrition."
+    },
+    {
+      "nom": "Infamie",
+      "groupe": "Renommée",
+      "cout": "••",
+      "effet": "Célèbre pour une horreur commise : +2 diff. aux jets sociaux, voire chasse à l'homme par les autorités."
+    },
+    {
+      "nom": "Sombre secret",
+      "groupe": "Renommée",
+      "cout": "•",
+      "effet": "Comme Infamie mais connu de très peu de monde — plus facile à découvrir qu'à exploiter largement."
+    },
+    {
+      "nom": "Partenaire tristement célèbre",
+      "groupe": "Renommée",
+      "cout": "•",
+      "effet": "Un proche important est frappé d'Infamie, ce qui rejaillit parfois sur le personnage."
+    },
+    {
+      "nom": "Indigent",
+      "groupe": "Ressources",
+      "cout": "•",
+      "effet": "Ne possède ni argent ni logement."
+    },
+    {
+      "nom": "Ennemis",
+      "groupe": "Alliés",
+      "cout": "variable (Allié équivalent − 2, à négocier avec le MJ)",
+      "effet": "L'opposé des Alliés : des PNJ actifs qui veulent du mal au personnage."
+    },
+    {
+      "nom": "Adversaire",
+      "groupe": "Mentor",
+      "cout": "variable (à négocier avec le MJ)",
+      "effet": "L'opposé de Mentor : un Garou rival (ou une meute) qui veut du mal au personnage ou à sa meute."
+    }
+  ],
+  "ATTRIBUTS": {
+    "Physiques": [
+      "Force",
+      "Dextérité",
+      "Vigueur"
+    ],
+    "Sociaux": [
+      "Charisme",
+      "Manipulation",
+      "Sang-froid"
+    ],
+    "Mentaux": [
+      "Intelligence",
+      "Astuce",
+      "Résolution"
+    ]
+  },
+  "COMPETENCES": {
+    "Physiques": [
+      "Armes à feu",
+      "Artisanat",
+      "Athlétisme",
+      "Bagarre",
+      "Conduite",
+      "Furtivité",
+      "Larcin",
+      "Mêlée",
+      "Survie"
+    ],
+    "Sociales": [
+      "Animaux",
+      "Commandement",
+      "Empathie",
+      "Étiquette",
+      "Expérience de la rue",
+      "Intimidation",
+      "Persuasion",
+      "Représentation",
+      "Subterfuge"
+    ],
+    "Mentales": [
+      "Érudition",
+      "Finances",
+      "Investigation",
+      "Médecine",
+      "Occultisme",
+      "Politique",
+      "Sciences",
+      "Technologie",
+      "Vigilance"
+    ]
+  },
+  "AUSPICES": [
+    "Ragabash",
+    "Théurge",
+    "Philodox",
+    "Galliard",
+    "Ahroun"
+  ],
+  "TRIBUS": [
+    "Arpenteurs silencieux",
+    "Conseil fantôme",
+    "Crocs d'argent",
+    "Enfants de Gaïa",
+    "Furies noires",
+    "Gardiens du grand cerf",
+    "Griffes rouges",
+    "Marcheurs sur verre",
+    "Rongeurs d'os",
+    "Seigneurs de l'ombre",
+    "Traqueurs des tempêtes"
+  ],
+  "FORMES": [
+    {
+      "nom": "Homidé",
+      "cout": "Gratuit",
+      "details": [
+        "Immunisé contre l'argent"
+      ]
+    },
+    {
+      "nom": "Glabro",
+      "cout": "1 test de Rage",
+      "details": [
+        "Jets physiques : +2 dés",
+        "Jets sociaux : -2 dés*",
+        "Régénération : 1 dégât superficiel par test de Rage"
+      ]
+    },
+    {
+      "nom": "Crinos",
+      "cout": "2 tests de Rage",
+      "details": [
+        "Dépense 1 Volonté par tour, sinon frénésie",
+        "Jets physiques : +4 dés",
+        "Niveaux de santé : +4",
+        "Jets sociaux et de Furtivité : échec automatique",
+        "Régénération : 2 dégâts superficiels par test de Rage",
+        "Griffes : dégâts +3 · Morsure : dégâts aggravés +1",
+        "Provoque le Délire"
+      ]
+    },
+    {
+      "nom": "Hispo",
+      "cout": "1 test de Rage",
+      "details": [
+        "Jets physiques : +2 dés**",
+        "Jets de Furtivité : -2 dés",
+        "Jets sociaux : limités aux loups et aux Garous",
+        "Régénération : 1 dégât superficiel par test de Rage",
+        "Morsure : dégâts aggravés +1"
+      ]
+    },
+    {
+      "nom": "Lupus",
+      "cout": "Gratuit",
+      "details": [
+        "Immunisé contre l'argent",
+        "Jets sociaux : limités aux loups et aux Garous"
+      ]
+    }
+  ],
+  "FORMES_NOTE": "* Ne s'applique pas à l'Intimidation et aux non-humains. ** Ne s'applique pas aux jets de Furtivité."
+}
