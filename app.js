@@ -31,19 +31,19 @@ if(!reference){p.append(el('p',referenceError?'Catalogue indisponible':'Chargeme
 character.attributes??={};character.skills??={};character.specialties??={};
 for(const [title,groups,values,isAttr] of [['Attributs',reference.ATTRIBUTS,character.attributes,true],['Compétences',reference.COMPETENCES,character.skills,false]]){
 const section=el('section');section.append(el('h3',title));const grid=el('div',undefined,'characteristics-grid');
-for(const [group,names] of Object.entries(groups)){const col=el('div');col.append(el('h4',group));for(const name of names){const row=el('div',undefined,'characteristic-row');const base=values[name]??(isAttr?1:0);let mod=0,blocked=false,conditional=false;const f=state.form;
+for(const [group,names] of Object.entries(groups)){const col=el('div');const heading=el('h4',group,'characteristic-heading');if(isAttr&&group==='Sociaux'&&!state.editing){const restriction=state.form===1?'Sauf Intimidation et non-humains':state.form===2?'Échec automatique':state.form>=3?'Loups et Garous uniquement':'';heading.append(el('small',restriction,'group-restriction '+(state.form===2?'blocked-note':'conditional-note')))}col.append(heading);for(const name of names){const row=el('div',undefined,'characteristic-row');const base=values[name]??(isAttr?1:0);let mod=0,blocked=false,conditional=false;const f=state.form;
 if(isAttr&&group==='Physiques')mod=f===2?4:f===1||f===3?2:0;
 if(isAttr&&group==='Sociaux'){if(f===1){mod=-2;conditional=true}if(f===2)blocked=true;if(f===3||f===4)conditional=true}
 if(!isAttr&&name==='Furtivité'){if(f===2)blocked=true;if(f===3)mod=-2}
-const label=el('span',name,'characteristic-label');row.append(label);
+const label=el('span',name,'characteristic-label');if(!state.editing&&name==='Furtivité'&&blocked)label.append(el('small','Échec automatique','blocked-note stealth-restriction'));row.append(label);
 const line=el('div',undefined,'characteristic-dots');const effective=base+mod;
-if(!state.editing&&effective<0){for(let i=0;i< -effective;i++)line.append(el('span','−','negative-dot'))}
-const count=state.editing?5:Math.max(5,effective);for(let i=1;i<=count;i++){const target=el(state.editing?'button':'span',undefined,'dot-target');let cls='dot';if(i<=base)cls+=' filled';if(!state.editing){if(i>base&&i<=effective)cls+=' bonus-dot';if(i<=base&&i>effective)cls+=' penalty-dot'}target.append(el('span',undefined,cls));if(state.editing){target.type='button';target.setAttribute('aria-label',name+' '+i);target.onclick=()=>{values[name]=Math.max(isAttr?1:0,i===base?i-1:i);renderPanel()}}line.append(target)}
+if(!state.editing){const debt=el('span',undefined,'negative-slots');for(let i=0;i<2;i++)debt.append(el('span','−','negative-dot'+(i< -effective?'':' hidden-slot')));line.append(debt)}
+const count=state.editing?5:isAttr&&group==='Physiques'?9:5;for(let i=1;i<=count;i++){const target=el(state.editing?'button':'span',undefined,'dot-target');let cls='dot';if(i<=base)cls+=' filled';if(!state.editing){if(i>base&&i<=effective)cls+=' bonus-dot';if(i<=base&&i>effective)cls+=' penalty-dot'}if(!state.editing&&i>Math.max(5,effective))target.classList.add('hidden-slot');target.append(el('span',undefined,cls));if(state.editing){target.type='button';target.setAttribute('aria-label',name+' '+i);target.onclick=()=>{values[name]=Math.max(isAttr?1:0,i===base?i-1:i);renderPanel()}}line.append(target)}
 if(!state.editing&&blocked)line.classList.add('blocked-dots');row.append(line);
-if(!state.editing&&(mod||blocked||conditional)){const note=el('small',blocked?'Échec automatique':conditional?(f===1?'−2 sauf Intimidation / non-humains':'Loups et Garous uniquement'):(mod>0?'+'+mod:String(mod)),blocked?'blocked-note':conditional?'conditional-note':'modifier-note');row.append(note)}
+
 if(!isAttr){const specs=character.specialties[name]??[];if(state.editing){specs.forEach((spec,i)=>{const wrap=el('div',undefined,'specialty-edit');const input=el('input');input.value=spec;input.placeholder='Spécialisation';input.oninput=()=>specs[i]=input.value;wrap.append(input,button('×',()=>{specs.splice(i,1);renderPanel()}));row.append(wrap)});row.append(button('+ Spé',()=>{(character.specialties[name]??=[]).push('');renderPanel()}))}else if(specs.some(s=>s.trim()))row.append(el('small',specs.filter(s=>s.trim()).join(', '),'specialty-text'))}
 col.append(row)}grid.append(col)}section.append(grid);p.append(section)}
-if(state.form!==0)p.append(el('p','Les ronds colorés représentent les modificateurs de jets, pas une modification permanente des attributs. En Hispo, le bonus physique ne s’applique pas à la Furtivité. En Glabro, le malus social est conditionnel.','placeholder'));
+p.append(el('p','Les ronds colorés représentent les modificateurs de jets. En Hispo, le bonus physique ne s’applique pas à la Furtivité. En Glabro, le malus social est conditionnel.','placeholder'));
 }
 const SAVE_KEY='ww-character-v1';
 function snapshot(){return {version:1,character,state:{form:state.form,gauges:state.gauges,notes:state.notes}}}
