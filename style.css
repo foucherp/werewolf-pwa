@@ -20,3 +20,29 @@
 .power-card{padding:3px 0;gap:0}.power-inline{min-width:0;display:block;flex:1;line-height:1.25}.power-inline .trait-name{display:inline;padding:0;margin:0 5px 0 0;font-size:14px;min-height:0;border:0;background:none}.power-inline .power-meta{display:inline;font-size:11px}.power-head{align-items:baseline;gap:6px}.power-pool{flex:none;max-width:42%;font-size:12px}.power-effect{font-size:13px;line-height:1.3}
 
 .power-card{padding:7px 0;margin:0 0 2px}
+
+/* Attaches : trois fiches verticales dans l'espace disponible */
+.touchstones-panel{display:flex;flex-direction:column;min-height:0;padding-block:10px}
+.touchstone-heading{display:flex;align-items:center;gap:12px;margin-bottom:8px;padding-bottom:5px}
+.touchstone-heading small{margin-left:auto}.touchstone-heading button{font-size:13px;min-height:32px;padding:3px 9px}
+.touchstone-stack{display:grid;grid-template-rows:repeat(3,minmax(0,1fr));gap:8px;flex:1;min-height:0}
+.touchstone-card{display:grid;grid-template-columns:minmax(90px,24%) minmax(0,1fr);gap:12px;border:1px solid var(--line);border-radius:5px;padding:8px;margin:0;min-height:0}
+.touchstone-left{display:flex;flex-direction:column;gap:3px;min-height:0;align-items:stretch}
+.touchstone-portrait{flex:1;min-height:0;display:grid;place-items:center;background:var(--panel);color:var(--muted);overflow:hidden}
+.touchstone-portrait .portrait-open{min-height:0;min-width:0;overflow:hidden}.touchstone-portrait img{width:100%;height:100%;object-fit:contain;display:block}
+.touchstone-info{display:flex;flex-direction:column;gap:4px;min-height:0;min-width:0}
+.touchstone-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 12px}
+.touchstone-fields .identity-field{padding:0;gap:0;line-height:1.2;min-width:0}
+.touchstone-fields .identity-field strong{overflow-wrap:anywhere;font-size:15px}
+.touchstone-fields input{min-height:30px;padding:3px 6px;width:100%;font-size:14px}
+.touchstone-note{display:flex;flex:1;flex-direction:column;min-height:0;font-size:13px;color:var(--muted)}
+.touchstone-note textarea{flex:1;min-height:34px;resize:none;padding:5px 7px;font-size:14px;line-height:1.25}
+.touchstone-card button:not(.portrait-open){min-height:26px;padding:2px 6px;font-size:12px}
+.touchstone-info>button{align-self:end}
+@media (orientation:portrait) and (min-width:600px) and (min-height:750px){
+ body:has(.touchstones-panel){height:100dvh;min-height:0}
+ body:has(.touchstones-panel) header,body:has(.touchstones-panel) footer{flex-shrink:0}
+ .touchstones-panel{flex:1 1 0;overflow:auto}
+ .touchstone-stack{min-height:510px}
+}
+@media (max-width:599px),(orientation:landscape){.touchstone-stack{grid-template-rows:none;grid-auto-rows:minmax(190px,auto)}.touchstone-portrait{min-height:95px}.touchstone-note textarea{min-height:55px}}
