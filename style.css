@@ -18,3 +18,5 @@
 .power-card{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:5px 0;margin:0;gap:1px}.power-head{align-items:baseline;gap:8px}.power-head .trait-name{min-height:0;padding:2px 0;line-height:1.25;text-align:left}.power-pool{font-size:13px;text-align:right;line-height:1.2}.power-meta{font-size:11px;line-height:1.3}.power-effect{font-size:14px;line-height:1.35;white-space:pre-wrap}.power-card>button{min-height:28px;padding:2px 6px;font-size:12px}
 
 .power-card{padding:3px 0;gap:0}.power-inline{min-width:0;display:block;flex:1;line-height:1.25}.power-inline .trait-name{display:inline;padding:0;margin:0 5px 0 0;font-size:14px;min-height:0;border:0;background:none}.power-inline .power-meta{display:inline;font-size:11px}.power-head{align-items:baseline;gap:6px}.power-pool{flex:none;max-width:42%;font-size:12px}.power-effect{font-size:13px;line-height:1.3}
+
+.power-card{padding:7px 0;margin:0 0 2px}
