@@ -1,4 +1,4 @@
-const CACHE='werewolf-shell-0.0.12';
+const CACHE='werewolf-shell-0.0.13';
 const ASSETS=['./','./index.html','./style.css','./app.js','./data/reference.json','./manifest.webmanifest','./icon.svg','./pwa.js'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(p=>new Request(p,{cache:'reload'}))))));
 self.addEventListener('message',e=>{if(e.data==='ACTIVATE_UPDATE')self.skipWaiting()});
