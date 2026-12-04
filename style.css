@@ -72,3 +72,5 @@
 .trait-description{display:flex;flex-direction:column;gap:6px;margin:12px 0}.trait-description>span{font-weight:bold}.trait-description textarea{box-sizing:border-box;width:100%;min-height:110px;resize:vertical}.trait-reference{white-space:pre-wrap}
 
 .trait-name .trait-personal-inline{display:inline;font-size:.75em;font-style:italic;font-weight:normal;color:var(--muted);white-space:normal;overflow-wrap:anywhere}.trait-section>.trait-row:last-child{border-bottom:0}.trait-section .trait-name{min-width:0;white-space:normal;overflow-wrap:anywhere}.trait-section .trait-row>.dots{flex-shrink:0}
+
+nav .tab-short{display:none}nav button{min-width:0}@media(max-width:600px){nav #tab1 .tab-full{display:none}nav #tab1 .tab-short{display:inline}nav button{padding-inline:3px;white-space:nowrap;font-size:clamp(10px,2.6vw,14px)}}
