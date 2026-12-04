@@ -68,3 +68,5 @@
 
 /* Only the dot changes fill, not its touch target. */
 .despair-grid button.dot-target,.despair-grid button.dot-target[aria-pressed="true"],.despair-grid button.dot-target:hover,.despair-grid button.dot-target:active{background:transparent;border:0;box-shadow:none}.despair-grid button.dot-target:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+
+.trait-description{display:flex;flex-direction:column;gap:6px;margin:12px 0}.trait-description>span{font-weight:bold}.trait-description textarea{box-sizing:border-box;width:100%;min-height:110px;resize:vertical}.trait-reference{white-space:pre-wrap}
