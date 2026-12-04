@@ -138,3 +138,43 @@ function persist(){if(!ready||busy)return;updateChooser();if(!loadFailed)save();
 document.addEventListener('input',persist);document.addEventListener('change',persist);document.addEventListener('click',persist);window.addEventListener('pagehide',persist);
 async function initializeStorage(){document.body.inert=true;status.textContent='Chargement de la fiche…';try{const last=await readSheet('active-sheet');if(typeof last==='string')activeId=last;let data=await readSheet();let legacy=false;if(data===undefined&&activeId===SAVE_KEY){const raw=localStorage.getItem(SAVE_KEY);if(raw){data=JSON.parse(raw);legacy=true}}if(data!==undefined){restore(data);if(legacy){character.portrait=await optimizePortrait(character.portrait);if(await save())status.textContent='Fiche migrée et sauvegardée'}else status.textContent='Fiche restaurée'}else {await save();status.textContent='Nouvelle fiche'}}catch(e){loadFailed=true;status.textContent='Restauration impossible : importez une sauvegarde JSON'}finally{await refreshBackupEntries();ready=true;document.body.inert=false;updateChooser();renderForms();renderGauges();renderPanel()}}
 initializeStorage();
+
+// Touch navigation adapted from Shadowrun Companion.
+
+let tabSwipe=null, suppressSwipeClickUntil=0;
+function swipeDirection(dx,dy,elapsed){
+ return elapsed<=1200&&Math.abs(dx)>=50&&Math.abs(dx)>=1.6*Math.abs(dy)?(dx<0?1:-1):0;
+}
+function swipeAllowed(){return ready&&!busy&&!state.editing&&!document.querySelector("dialog[open]");}
+document.addEventListener("touchstart",ev=>{
+ tabSwipe=null;
+ if(ev.touches.length!==1||!swipeAllowed()||!ev.target.closest("#panel")||ev.target.closest("input,textarea,select,button,a,[data-act],[contenteditable]"))return;
+ const t=ev.touches[0];
+ if(t.clientX<24||t.clientX>window.innerWidth-24)return;
+ tabSwipe={id:t.identifier,x:t.clientX,y:t.clientY,time:Date.now(),sheet:activeId,tab:state.tab,axis:null};
+},{passive:true});
+document.addEventListener("touchmove",ev=>{
+ if(!tabSwipe)return;
+ if(ev.touches.length!==1||!swipeAllowed()){tabSwipe=null;return;}
+ const t=ev.touches[0];if(t.identifier!==tabSwipe.id){tabSwipe=null;return;}
+ const dx=Math.abs(t.clientX-tabSwipe.x),dy=Math.abs(t.clientY-tabSwipe.y);
+ if(!tabSwipe.axis&&Math.max(dx,dy)>12){
+  if(dy>=dx*.8){tabSwipe=null;return;}
+  if(dx>dy*1.6)tabSwipe.axis="horizontal";
+ }
+ if(tabSwipe.axis==="horizontal"&&ev.cancelable)ev.preventDefault();
+},{passive:false});
+document.addEventListener("touchcancel",()=>{tabSwipe=null;},{passive:true});
+document.addEventListener("touchend",ev=>{
+ const g=tabSwipe;tabSwipe=null;
+ if(!g||ev.touches.length||!swipeAllowed()||g.sheet!==activeId||g.tab!==state.tab)return;
+ const t=Array.from(ev.changedTouches).find(t=>t.identifier===g.id);if(!t)return;
+ const direction=swipeDirection(t.clientX-g.x,t.clientY-g.y,Date.now()-g.time);
+ if(!direction)return;
+ const index=g.tab,next=index+direction;
+ if(index<0||next<0||next>=tabs.length)return;
+ if(ev.cancelable)ev.preventDefault();
+ suppressSwipeClickUntil=Date.now()+350;
+ state.tab=next;renderPanel();$('#panel').scrollTop=0;window.scrollTo(0,0);
+},{passive:false});
+document.addEventListener("click",ev=>{if(Date.now()<suppressSwipeClickUntil&&ev.detail!==0){ev.preventDefault();ev.stopImmediatePropagation();}},{capture:true});
