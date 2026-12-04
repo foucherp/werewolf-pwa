@@ -74,7 +74,7 @@ function renderTouchstones(p){
  if(state.editing){const file=el('input');file.type='file';file.accept='image/*';file.hidden=true;file.onchange=()=>{const f=file.files[0];if(!f)return;const reader=new FileReader();reader.onload=async()=>{const src=await optimizePortrait(reader.result);if(character.touchstones.includes(t)){t.portrait=src;persist();renderPanel()}};reader.readAsDataURL(f)};left.append(file,button(t.portrait?'Changer':'Importer',()=>file.click()));if(t.portrait)left.append(button('Retirer',()=>{t.portrait='';persist();renderPanel()}))}
  const right=el('div',undefined,'touchstone-info'),fields=el('div',undefined,'touchstone-fields');
  for(const [k,label] of [['prenom','Prénom'],['nom','Nom'],['occupation','Occupation'],['lien','Lien']])fields.append(field(label,t[k],v=>t[k]=v));
- right.append(fields);const note=el('label',undefined,'touchstone-note');note.append(el('span','Notes'));const area=el('textarea');area.value=t.notes;area.placeholder='Notes sur cette attache…';area.oninput=()=>{t.notes=area.value;persist()};note.append(area);right.append(note);
+ right.append(fields);const note=el('label',undefined,'touchstone-note');note.append(el('span','Notes'));if(state.editing){const area=el('textarea');area.value=t.notes;area.placeholder='Notes sur cette attache…';area.oninput=()=>{t.notes=area.value;persist()};note.append(area)}else{note.append(el('div',t.notes||'','touchstone-note-reading'))}right.append(note);
  if(state.editing)right.append(button('Supprimer cette attache',()=>{if(confirm('Supprimer cette attache ?')){list.splice(i,1);persist();renderPanel()}}));
  card.append(left,right);stack.append(card);
  });
