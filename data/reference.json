@@ -1541,7 +1541,8 @@
       "groupement": "—",
       "duree": "Un voyage",
       "effet": "Trajet anormalement rapide : gratuit pour soi, 1 test de Rage pour la meute (ou jusqu'à Sagesse non-membres). Animaux, humains et machines ne suivent pas votre trajet ; retards et contrôles disparaissent, sauf intervention surnaturelle ou obstacle naturel. +½ Sagesse (arrondi sup) aux jets d'Expérience de la rue, de Conduite ou pour éviter d'être intercepté ou suivi.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Chance du voyageur"
     },
     {
       "nom": "Second Skin",
@@ -1553,7 +1554,8 @@
       "groupement": "Manipulation + Sagesse",
       "duree": "Une scène",
       "effet": "Prend une apparence humaine adaptée à la situation (sexe, origine, coiffure, traits), sans imiter une personne précise ni changer ses attributs. Diff 3 ; chaque point de marge permet de modifier une caractéristique physique. Critique : un avantage Apparence possible. Résultat brutal : un défaut Apparence. Homidé ou glabro seulement.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Seconde peau"
     },
     {
       "nom": "Word of Honor",
@@ -1565,7 +1567,8 @@
       "groupement": "—",
       "duree": "Un jour",
       "effet": "Dire la vérité entraîne les autres : +Honneur aux jets d'Étiquette, de Commandement, de Représentation ou de Persuasion quand vous dites la vérité. Pendant la durée, mentir ou utiliser Subterfuge inflige un chagrin d'Honneur. Utilisable sous toutes formes.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Parole d’honneur"
     },
     {
       "nom": "Wounding Lies",
@@ -1577,7 +1580,8 @@
       "groupement": "—",
       "duree": "—",
       "effet": "Après un jet social gagné, une attaque verbale surnaturelle inflige des dégâts de Volonté superficiels égaux à la moitié de votre Sagesse (arrondi sup). Utilisable sous toutes formes sauf crinos ; la cible doit comprendre le Garou.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Mensonges blessants"
     },
     {
       "nom": "The Line of No Approach",
@@ -1589,7 +1593,8 @@
       "groupement": "Sang-froid + Sagesse",
       "duree": "Un tour par point de marge, ou une scène sur victoire critique",
       "effet": "Impose une distance entre deux cibles (dont vous-même, possiblement) : elles ne peuvent se rapprocher, sauf si l'une recule. Diff 3 ; les cibles surnaturelles peuvent résister avec Force + Résolution. Résultat brutal : les deux cibles sont brutalement rapprochées. Utilisable sous toutes formes.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Ligne infranchissable"
     },
     {
       "nom": "Visions of Moments Lost",
@@ -1601,7 +1606,8 @@
       "groupement": "Sang-froid + Gloire",
       "duree": "Une scène",
       "effet": "Projette à la vue de tous les souvenirs ou pensées d'une cible. Gratuit pour soi, 1 Volonté pour autrui ; diff 3 (diff 1 pour soi). Une cible non consentante peut résister avec Sang-froid + Résolution et doit être maîtrisée. Résultat brutal : 1 niveau de Volonté aggravée.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Visions des instants perdus"
     },
     {
       "nom": "Consume Rage",
@@ -1613,7 +1619,8 @@
       "groupement": "Gloire",
       "duree": "Une scène",
       "effet": "Désignez un loup-garou adverse : pendant la scène, chaque altération infligée (Santé ou Volonté) lui fait perdre toute sa Rage restante, que vous gagnez. Peut lui faire perdre son loup.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Absorber la Rage"
     },
     {
       "nom": "Harrowing Slash",
@@ -1625,7 +1632,8 @@
       "groupement": "—",
       "duree": "Une scène",
       "effet": "En crinos, gratuit : ajoute ½ Honneur (arrondi sup) en dégâts de Volonté superficiels à vos attaques de griffes. Sous une autre forme, 1 test de Rage pour une attaque de griffes à +0 dégât de Santé superficiel, en plus des dégâts de Volonté.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Entaille déchirante"
     },
     {
       "nom": "Mark of Prey",
@@ -1637,7 +1645,8 @@
       "groupement": "Charisme + Gloire, opposé à Sang-froid + Résolution (surnaturels)",
       "duree": "Jusqu'au lever du soleil",
       "effet": "Désigne une cible : humains et animaux la harcèlent ou l'attaquent automatiquement. Les surnaturels peuvent résister par opposition, et se libèrent après avoir subi des dégâts (Volonté ou Santé) égaux à Gloire + marge. Utilisable sous toutes formes.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Marque de la proie"
     },
     {
       "nom": "Curse of Isolation",
@@ -1649,7 +1658,8 @@
       "groupement": "Résolution + Gloire",
       "duree": "Un nombre de jours égal à la Gloire",
       "effet": "Choisit un Historique d'une cible dont vous avez goûté le sang (diff = sa valeur). Succès : valeur réduite temporairement de 1 (+1 par 2 points de marge). Critique ou résultat brutal : ramené à 1 (ou 0). Résultat brutal : perte temporaire d'accès à un Historique. Utilisable sous toutes formes.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Malédiction de l’isolement"
     },
     {
       "nom": "Eyes on the Inside",
@@ -1661,7 +1671,8 @@
       "groupement": "Résolution + Honneur",
       "duree": "Tant que le contact est maintenu",
       "effet": "Pose le visage contre une porte, un mur ou un contenant pour sentir ce qu'il y a de l'autre côté. Diff 2 (cloison fine), 3 (porte épaisse ou mur standard), 4 (mur épais). Se combine avec Yeux de la chouette. Utilisable sous toutes formes.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Yeux de l’intérieur"
     },
     {
       "nom": "Mutable Scent",
@@ -1673,7 +1684,8 @@
       "groupement": "—",
       "duree": "Une scène",
       "effet": "+Sagesse aux jets de Subterfuge et de Furtivité pour usurper une identité, masquer sa tribu, son Patron ou sa nature garou, et aux jets pour éviter une détection surnaturelle de sa nature. Sauf en crinos.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Odeur changeante"
     },
     {
       "nom": "Umbral Endurance",
@@ -1685,7 +1697,8 @@
       "groupement": "—",
       "duree": "Une scène (ou deux heures par point de Sagesse)",
       "effet": "Au lieu de dépenser de la Volonté pour rester dans l'Umbra, fait un test de Rage pour y rester un nombre de scènes égal à sa Sagesse. Utilisable à nouveau seulement après être sorti puis revenu dans l'Umbra.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Endurance umbrale"
     },
     {
       "nom": "The All-Seeing Eye",
@@ -1697,7 +1710,8 @@
       "groupement": "Intelligence + Sagesse",
       "duree": "Une scène",
       "effet": "Nécessite un appareil (ordinateur, tablette, téléphone). Diff 3 pour accéder au flux audio ou vidéo d'un appareil décrit ; chaque point de marge supplémentaire donne un autre flux. Le conteur peut augmenter la difficulté pour un appareil bien protégé.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Œil omniscient"
     },
     {
       "nom": "Moon's Cleansing",
@@ -1709,7 +1723,8 @@
       "groupement": "—",
       "duree": "—",
       "effet": "Après avoir gagné un point de harano ou de hauglosk dans la même scène : dépense d'abord la Volonté, puis les 4 tests de Rage. Si le loup n'est pas perdu, un jet spécial d'un dé de Rage ; sans résultat brutal, le point est retiré. Peut se partager avec un autre Garou par étreinte (les deux paient). Ne fonctionne pas sur un personnage déjà basculé.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Purification lunaire"
     },
     {
       "nom": "Den Guardian's Desperation",
@@ -1721,7 +1736,8 @@
       "groupement": "—",
       "duree": "Jusqu'à la fin du conflit",
       "effet": "Une fois par conflit, quand une Attache est menacée : gagne des niveaux de Santé temporaires égaux à son Honneur, qui disparaissent à la fin de son dernier tour du conflit. Les dégâts qui dépassent sa Santé normale passent en Volonté et déclenchent un chagrin d'Honneur.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Désespoir du gardien du refuge"
     },
     {
       "nom": "Silence the Slain",
@@ -1733,7 +1749,8 @@
       "groupement": "—",
       "duree": "Un conflit",
       "effet": "Après avoir blessé un adversaire par attaque physique, fait un test de Rage : la victime ne peut plus faire de bruit pendant le conflit (plus de paroles, de coups sourds, de tirs assourdis).",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Réduire les morts au silence"
     },
     {
       "nom": "Primal Howl",
@@ -1745,7 +1762,8 @@
       "groupement": "Charisme + Gloire",
       "duree": "Tours égaux à la marge",
       "effet": "Diff 3. Humains et animaux qui l'entendent font un jet de Sang-froid + Résolution, sinon fuient terrifiés pendant autant de tours que la marge. Surnaturels : même jet ; en échec, deux dés de malus à tous leurs jets pendant la marge. Un succès immunise la cible pour la scène.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Hurlement primordial"
     },
     {
       "nom": "Perfect Bait",
@@ -1757,7 +1775,8 @@
       "groupement": "Manipulation + Sagesse",
       "duree": "Une scène",
       "effet": "Le hurlement se déforme : chacun hors de la meute entend le son qui l'attire le plus. Diff 3. Ceux qui l'entendent doivent réussir Résolution + Sang-froid (avec plus de succès) ou suivre le bruit jusqu'à sa source. Un échec du don rend tout le monde méfiant.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Appât parfait"
     },
     {
       "nom": "Final Offering",
@@ -1769,7 +1788,8 @@
       "groupement": "Vigueur + Gloire",
       "duree": "Une scène",
       "effet": "Frappe foudroyante : test de Vigueur + Gloire, diff = nombre d'adversaires. Chaque ennemi du conflit subit 1 dégât aggravé de Santé par succès de marge, et le Garou aussi. Il disparaît ensuite de la scène jusqu'à la fin du combat, puis réapparaît inconscient et à l'article de la mort.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Dernière offrande"
     },
     {
       "nom": "Shredded Gauntlet Strike",
@@ -1781,7 +1801,8 @@
       "groupement": "Dextérité + Furtivité + Sagesse",
       "duree": "Une action",
       "effet": "Uniquement pour ouvrir un combat par attaque surprise. Attaque à distance jusqu'à 3 m par point de Sagesse, à travers le Rempart, en visant la cible ou son ombre. Résultat brutal ou échec total : 1 niveau de Santé aggravé pour le Garou.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Frappe du Goulet déchiré"
     },
     {
       "nom": "Bonds of Communion",
@@ -1793,7 +1814,8 @@
       "groupement": "—",
       "duree": "Spéciale",
       "effet": "Choisit un type d'esprit et s'y accorde (1 test de Rage) : le perçoit, sait s'il est dans l'Umbra ou manifesté, communique sans aide. Nombre de types = Sagesse. Nouvel interdit : blesser un esprit de ce type fait perdre l'accord pendant un cycle lunaire. Utilisable seulement sous forme surnaturelle.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Liens de communion"
     },
     {
       "nom": "Speak the Forbidden Tongue",
@@ -1805,7 +1827,8 @@
       "groupement": "Résolution + Sagesse",
       "duree": "Une scène",
       "effet": "Parle la langue des créatures du Wyrm : gratuit pour les conversations simples. Pour gagner la confiance d'une nouvelle créature en se faisant passer pour l'une des siennes : 1 Volonté, diff 3 ; réussite = +Sagesse aux jets sociaux contre elle pour la scène. Un combat met fin à l'effet. Résultat brutal : test de harano ou de hauglosk, au choix. Utilisable sous toutes formes.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Parler la langue interdite"
     },
     {
       "nom": "Reinforced Durance",
@@ -1817,7 +1840,8 @@
       "groupement": "Intelligence + Gloire",
       "duree": "—",
       "effet": "Prolonge le lien d'un esprit lié (diff 2 ou moitié de sa Puissance, la plus haute des deux) : une semaine par succès, plus une semaine par point de marge. Pour un talen : diff 2 + sa valeur, un usage supplémentaire. Une seule fois par session. Peut froisser l'esprit.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Captivité renforcée"
     },
     {
       "nom": "Power Surge",
@@ -1829,7 +1853,8 @@
       "groupement": "Charisme + Gloire",
       "duree": "Une scène",
       "effet": "Diff 2. Coupe le courant qui alimente une pièce ou un bâtiment. Chaque point de marge élargit la zone : maison (1), grande maison (2), commerce moyen (3), grand commerce (4), pâté de maisons, gratte-ciel ou entrepôt (5).",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Surtension"
     },
     {
       "nom": "Well-Oiled Machine",
@@ -1841,7 +1866,8 @@
       "groupement": "—",
       "duree": "Spéciale",
       "effet": "Imprègne un objet tenu en main : tant qu'il est manipulé chaque jour, il ne souffre ni du feu, ni de l'électricité, ni de l'eau, ni du froid, ni des chocs mineurs, ni de la négligence. Difficulté pour l'abîmer volontairement +½ Sagesse. Peut imprégner autant d'objets que sa Sagesse ; un objet abîmé volontairement perd l'imprégnation pour un mois lunaire. Suit le Garou comme un vêtement consacré, et se perd s'il est laissé dans l'Umbra.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Machine bien huilée"
     },
     {
       "nom": "Gauntlet Interface",
@@ -1853,7 +1879,8 @@
       "groupement": "Résolution + Sagesse",
       "duree": "—",
       "effet": "Nécessite un appareil. Test de Résolution + Sagesse contre la difficulté de la Gauntlet locale. Succès : pose autant de questions que sa Sagesse sur l'Umbra locale (puissance, esprits cachés, menaces), avec des réponses fiables. Utilisable sous toutes formes.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Interface du Goulet"
     },
     {
       "nom": "Scour Squirrel's Trove",
@@ -1865,7 +1892,8 @@
       "groupement": "Intelligence + Sagesse",
       "duree": "Un tour (à vérifier)",
       "effet": "Touche le sol : diff 2 (terre ou couvert végétal), 3 (pierre), 4 (béton, asphalte). Succès : une réponse, plus une par point de marge (ce qui se trouve sous soi, un objet dans 2 m, le type de revêtement, un passage récent) ; ou retrouve un objet tenu à la main caché à 3 m.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Fouiller le trésor de l’écureuil"
     },
     {
       "nom": "Implacable Grip",
@@ -1877,7 +1905,8 @@
       "groupement": "—",
       "duree": "Une scène",
       "effet": "Avant un test pour saisir un objet ou lutter au corps à corps, ajoute ½ Honneur (arrondi sup) aux réserves de dés pertinentes pour la scène.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Prise implacable"
     },
     {
       "nom": "Exposed Desire",
@@ -1889,7 +1918,8 @@
       "groupement": "Astuce + Gloire",
       "duree": "—",
       "effet": "Perçoit ce qu'une cible désire : observer le sujet un tour, puis dépenser la Volonté. Pas de jet contre les humains ; surnaturels et humains avertis doivent gagner un jet de Sang-froid + Astuce contre le don. Succès : le désir le plus fort du moment. Critique : une idée du pourquoi. Résultat brutal : la cible sait qu'elle est scrutée. Utilisable sous toutes formes.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Désir dévoilé"
     },
     {
       "nom": "Final Sight",
@@ -1901,7 +1931,8 @@
       "groupement": "Intelligence + Sagesse",
       "duree": "Instantanée",
       "effet": "Fixe un cadavre : diff 2 + 1 par 24 h depuis la mort (max 7). Succès : vit les derniers instants par un sens, plus un sens par 2 points de marge. Résultat brutal : 1 niveau de Volonté aggravée. Manger l'organe sensoriel rend le coût gratuit, mais c'est tabou pour beaucoup.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Dernière vision"
     },
     {
       "nom": "Footsteps of the Past",
@@ -1913,7 +1944,8 @@
       "groupement": "Résolution + Honneur",
       "duree": "—",
       "effet": "En touchant la chaussée, dépense 1 Volonté puis test de Résolution + Honneur (diff 3). Succès : une impression de qui a emprunté ce trajet dans les 24 h ; une question au conteur par point de marge sur les voyageurs.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Pas du passé"
     },
     {
       "nom": "Strength to Endure",
@@ -1925,7 +1957,8 @@
       "groupement": "Résolution + Honneur",
       "duree": "Une scène",
       "effet": "Pour un allié handicapé ou mourant : diff égale aux dégâts aggravés subis (sans compter les niveaux temporaires). Succès : stabilise la cible pour la scène ; elle peut communiquer, ou agir une fois sans malus si elle est inconsciente. Les soins ultérieurs sont facilités d'autant de points de marge.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Force de tenir bon"
     },
     {
       "nom": "Death's Quiet Call",
@@ -1937,7 +1970,8 @@
       "groupement": "Charisme + Sagesse, opposé à Sang-froid + Résolution",
       "duree": "—",
       "effet": "Fait entendre à une cible la voix de la Mort. Humains : meurent. Vampires, fantômes et morts-vivants : 2 dégâts superficiels à Santé et à Volonté, +1 par point de marge. Une cible ne subit ce don qu'une fois par scène.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Appel silencieux de la mort"
     },
     {
       "nom": "The Ties That Bind",
@@ -1949,157 +1983,183 @@
       "groupement": "Sang-froid + Honneur",
       "duree": "—",
       "effet": "Diff 3 : une question sur les relations de n'importe quel personnage de la scène, plus une par point de marge. Les réponses sont un nom, une émotion, ou oui / non ; elles ne révèlent pas un mensonge, seulement que les sentiments affichés ne sont pas sincères. Une fois par scène, utilisable sous toutes formes.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Les liens qui unissent"
     },
     {
       "nom": "Second Skin",
       "categorie": "Furies noires",
       "renomTotal": 3,
-      "aliasDe": "Ragabash"
+      "aliasDe": "Ragabash",
+      "nomFR": "Seconde peau"
     },
     {
       "nom": "Harrowing Slash",
       "categorie": "Enfants de Gaïa",
       "renomTotal": 3,
-      "aliasDe": "Ahroun"
+      "aliasDe": "Ahroun",
+      "nomFR": "Entaille déchirante"
     },
     {
       "nom": "The Line of No Approach",
       "categorie": "Enfants de Gaïa",
       "renomTotal": 6,
-      "aliasDe": "Philodox"
+      "aliasDe": "Philodox",
+      "nomFR": "Ligne infranchissable"
     },
     {
       "nom": "Mutable Scent",
       "categorie": "Conseil fantôme",
       "renomTotal": 3,
-      "aliasDe": "Rongeurs d'os"
+      "aliasDe": "Rongeurs d'os",
+      "nomFR": "Odeur changeante"
     },
     {
       "nom": "Umbral Endurance",
       "categorie": "Conseil fantôme",
       "renomTotal": 3,
-      "aliasDe": "Rongeurs d'os"
+      "aliasDe": "Rongeurs d'os",
+      "nomFR": "Endurance umbrale"
     },
     {
       "nom": "The All-Seeing Eye",
       "categorie": "Marcheurs sur verre",
       "renomTotal": 6,
-      "aliasDe": "Rongeurs d'os"
+      "aliasDe": "Rongeurs d'os",
+      "nomFR": "Œil omniscient"
     },
     {
       "nom": "Perfect Bait",
       "categorie": "Conseil fantôme",
       "renomTotal": 6,
-      "aliasDe": "Traqueurs des tempêtes"
+      "aliasDe": "Traqueurs des tempêtes",
+      "nomFR": "Appât parfait"
     },
     {
       "nom": "Bonds of Communion",
       "categorie": "Gardiens du grand cerf",
       "renomTotal": 3,
-      "aliasDe": "Conseil fantôme"
+      "aliasDe": "Conseil fantôme",
+      "nomFR": "Liens de communion"
     },
     {
       "nom": "Speak the Forbidden Tongue",
       "categorie": "Seigneurs de l'ombre",
       "renomTotal": 3,
-      "aliasDe": "Conseil fantôme"
+      "aliasDe": "Conseil fantôme",
+      "nomFR": "Parler la langue interdite"
     },
     {
       "nom": "Wounding Lies",
       "categorie": "Seigneurs de l'ombre",
       "renomTotal": 3,
-      "aliasDe": "Philodox"
+      "aliasDe": "Philodox",
+      "nomFR": "Mensonges blessants"
     },
     {
       "nom": "Reinforced Durance",
       "categorie": "Seigneurs de l'ombre",
       "renomTotal": 6,
-      "aliasDe": "Conseil fantôme"
+      "aliasDe": "Conseil fantôme",
+      "nomFR": "Captivité renforcée"
     },
     {
       "nom": "Consume Rage",
       "categorie": "Seigneurs de l'ombre",
       "renomTotal": 6,
-      "aliasDe": "Ahroun"
+      "aliasDe": "Ahroun",
+      "nomFR": "Absorber la Rage"
     },
     {
       "nom": "Visions of Moments Lost",
       "categorie": "Seigneurs de l'ombre",
       "renomTotal": 6,
-      "aliasDe": "Galliard"
+      "aliasDe": "Galliard",
+      "nomFR": "Visions des instants perdus"
     },
     {
       "nom": "Den Guardian's Desperation",
       "categorie": "Seigneurs de l'ombre",
       "renomTotal": 9,
-      "aliasDe": "Enfants de Gaïa"
+      "aliasDe": "Enfants de Gaïa",
+      "nomFR": "Désespoir du gardien du refuge"
     },
     {
       "nom": "Shredded Gauntlet Strike",
       "categorie": "Seigneurs de l'ombre",
       "renomTotal": 9,
-      "aliasDe": "Traqueurs des tempêtes"
+      "aliasDe": "Traqueurs des tempêtes",
+      "nomFR": "Frappe du Goulet déchiré"
     },
     {
       "nom": "Mark of Prey",
       "categorie": "Seigneurs de l'ombre",
       "renomTotal": 9,
-      "aliasDe": "Furies noires"
+      "aliasDe": "Furies noires",
+      "nomFR": "Marque de la proie"
     },
     {
       "nom": "Power Surge",
       "categorie": "Seigneurs de l'ombre",
       "renomTotal": 9,
-      "aliasDe": "Marcheurs sur verre"
+      "aliasDe": "Marcheurs sur verre",
+      "nomFR": "Surtension"
     },
     {
       "nom": "Primal Howl",
       "categorie": "Seigneurs de l'ombre",
       "renomTotal": 9,
-      "aliasDe": "Traqueurs des tempêtes"
+      "aliasDe": "Traqueurs des tempêtes",
+      "nomFR": "Hurlement primordial"
     },
     {
       "nom": "Silence the Slain",
       "categorie": "Seigneurs de l'ombre",
       "renomTotal": 9,
-      "aliasDe": "Traqueurs des tempêtes"
+      "aliasDe": "Traqueurs des tempêtes",
+      "nomFR": "Réduire les morts au silence"
     },
     {
       "nom": "Implacable Grip",
       "categorie": "Crocs d'argent",
       "renomTotal": 3,
-      "aliasDe": "Griffes rouges"
+      "aliasDe": "Griffes rouges",
+      "nomFR": "Prise implacable"
     },
     {
       "nom": "Moon's Cleansing",
       "categorie": "Crocs d'argent",
       "renomTotal": 3,
-      "aliasDe": "Enfants de Gaïa"
+      "aliasDe": "Enfants de Gaïa",
+      "nomFR": "Purification lunaire"
     },
     {
       "nom": "Strength to Endure",
       "categorie": "Crocs d'argent",
       "renomTotal": 3,
-      "aliasDe": "Arpenteurs silencieux"
+      "aliasDe": "Arpenteurs silencieux",
+      "nomFR": "Force de tenir bon"
     },
     {
       "nom": "Word of Honor",
       "categorie": "Crocs d'argent",
       "renomTotal": 3,
-      "aliasDe": "Philodox"
+      "aliasDe": "Philodox",
+      "nomFR": "Parole d’honneur"
     },
     {
       "nom": "Traveler's Luck",
       "categorie": "Arpenteurs silencieux",
       "renomTotal": 3,
-      "aliasDe": "Ragabash"
+      "aliasDe": "Ragabash",
+      "nomFR": "Chance du voyageur"
     },
     {
       "nom": "Scour Squirrel's Trove",
       "categorie": "Arpenteurs silencieux",
       "renomTotal": 3,
-      "aliasDe": "Gardiens du grand cerf"
+      "aliasDe": "Gardiens du grand cerf",
+      "nomFR": "Fouiller le trésor de l’écureuil"
     },
     {
       "nom": "An Exchange with Luna",
@@ -2111,7 +2171,8 @@
       "groupement": "—",
       "duree": "—",
       "effet": "Peut choisir d'échouer automatiquement à un ou plusieurs tests de Rage, en stockant la Rage ainsi perdue. Quand la lune est visible : test de Résolution + Honneur (diff 3) pour la récupérer. Utilisable sous toutes formes.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Un échange avec Luna"
     },
     {
       "nom": "Resist Toxin",
@@ -2123,7 +2184,8 @@
       "groupement": "Vigueur + Honneur",
       "duree": "—",
       "effet": "+Honneur à tous les jets pour résister aux poisons, venins, toxines et maladies. Un jet de Vigueur + Honneur (diff fixée par le conteur) peut réduire les effets ; une réussite critique ou une marge de 4 les annule. Version active : 1 test de Rage pour une défense contre une intoxication récréative.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Résister aux toxines"
     },
     {
       "nom": "Bestial Regression",
@@ -2135,7 +2197,8 @@
       "groupement": "Résolution + Sagesse, opposé à Sang-froid + Résolution",
       "duree": "Une scène",
       "effet": "Touche la cible : elle ne peut plus parler, écrire, signer ni faire de gestes ayant du sens. Les victimes surnaturelles peuvent dépenser 1 Volonté pour résister à l'effet complet, mais subissent alors deux dés de malus aux jets sociaux pour la scène. Utilisable sous toutes formes.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Régression bestiale"
     },
     {
       "nom": "Gnaw",
@@ -2147,7 +2210,8 @@
       "groupement": "—",
       "duree": "Une scène",
       "effet": "Mâchoires capables de briser toute barrière physique : +Gloire à tout jet pertinent (voir « Exploits de force »). Toute substance peut être rongée avec le temps, sauf les matières toxiques. Utilisable en crinos, hispo et lupus.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Ronger"
     },
     {
       "nom": "Umbral Pocket",
@@ -2159,7 +2223,8 @@
       "groupement": "—",
       "duree": "Une scène ou jusqu'au retrait",
       "effet": "Fait disparaître un petit objet hors du Rempart : il devient introuvable par des moyens ordinaires, mais reste visible dans l'Umbra. L'objet doit tenir naturellement dans la main, une poche ou un petit sac. Le Garou peut le récupérer à volonté.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Poche umbrale"
     },
     {
       "nom": "Jump Scare",
@@ -2171,7 +2236,8 @@
       "groupement": "Manipulation + Gloire",
       "duree": "Une action",
       "effet": "Test contre Sang-froid + Astuce de la cible. En cas de victoire, la cible doit dépenser 1 Volonté ou perdre sa prochaine action (sans pouvoir utiliser la Volonté pour relancer). Utilisable sous toutes formes.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Frayeur soudaine"
     },
     {
       "nom": "Entreat",
@@ -2183,7 +2249,8 @@
       "groupement": "Charisme + Gloire",
       "duree": "Une scène",
       "effet": "Charme, amadoue ou force un esprit à se lier temporairement au Théurge (l'esprit peut résister). En cas de réussite, +2 dés à un jet d'une compétence avec laquelle l'esprit a une affinité. Le conteur tranche les affinités douteuses.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Implorer"
     },
     {
       "nom": "Summon Implement",
@@ -2195,7 +2262,8 @@
       "groupement": "Résolution + Sagesse",
       "duree": "—",
       "effet": "Test de don diff 3. En cas de réussite, tout talisman qui lui appartient, ou tout objet consacré par le Rite de Consécration, est instantanément ramené dans sa main, quel que soit son emplacement.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Invoquer un outil"
     },
     {
       "nom": "Bolt Hole",
@@ -2207,7 +2275,8 @@
       "groupement": "Sang-froid + Sagesse",
       "duree": "Une scène",
       "effet": "Test diff égale au Rempart local. En cas de réussite, le Garou est aspiré dans un refuge personnel de la taille d'une grande pièce, que les esprits moins puissants qu'un Incarna ne peuvent pas suivre. Chaque point de marge supplémentaire permet d'emmener un ami en contact physique. Résultat brutal : le refuge reflète ses peurs.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Trou de fuite"
     },
     {
       "nom": "Ghost Walk",
@@ -2219,7 +2288,8 @@
       "groupement": "Vigueur + Honneur",
       "duree": "Jusqu'à sortie de la surface",
       "effet": "Se met en phase avec le Rempart et traverse les surfaces non organiques (test diff = Rempart local -1). Ne protège ni des attaques ni d'une saisie. Seuls les objets consacrés suivent le Garou dans l'Umbra.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Marche spectrale"
     },
     {
       "nom": "Indomitable Spirit",
@@ -2231,7 +2301,8 @@
       "groupement": "—",
       "duree": "Une scène",
       "effet": "Ignore les effets de l'état Affaibli pour la scène, en activant le don.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Esprit indomptable"
     },
     {
       "nom": "Calcify",
@@ -2243,7 +2314,8 @@
       "groupement": "Sang-froid + Honneur",
       "duree": "Une scène",
       "effet": "Diff 3. En cas de réussite, quiconque veut ouvrir, détruire ou traverser l'objet (exploit de force ou test de Larcin) doit réussir un jet de diff 3 + la marge du Garou. Rayon maximal : 1 m dans chaque direction.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Calcifier"
     },
     {
       "nom": "Howl of Despair",
@@ -2255,7 +2327,8 @@
       "groupement": "Charisme + Gloire",
       "duree": "—",
       "effet": "Hurlement diff 3 : chacun dans la portée et hors de la meute subit 1 dégât de Volonté superficiel (2 en cas de réussite critique). Utilisable en lupus.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Hurlement de désespoir"
     },
     {
       "nom": "Tug the Leash",
@@ -2267,7 +2340,8 @@
       "groupement": "Sang-froid + Honneur",
       "duree": "—",
       "effet": "En frénésie, test diff 2 pour choisir une cible valable au lieu de suivre les pulsions. Il doit quand même attaquer, et les autres règles de frénésie s'appliquent. Pour sortir de frénésie, ajoute son Honneur au jet.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Tirer sur la laisse"
     },
     {
       "nom": "Light of the Moon",
@@ -2279,7 +2353,8 @@
       "groupement": "Charisme + Gloire",
       "duree": "Une scène ou jusqu'à l'incapacité",
       "effet": "Ceux qui le regardent doivent réussir Astuce + Sang-froid, contre son Charisme + Gloire, sinon ils sont éblouis (-2 dés sur les jets basés sur la vue). Vampires et créatures sensibles au soleil subissent 1 niveau de Santé aggravé par round d'exposition. Le don s'arrête si le Garou est incapacité ou y met fin.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Lumière de la lune"
     },
     {
       "nom": "The Howl Carries",
@@ -2291,7 +2366,8 @@
       "groupement": "—",
       "duree": "Jusqu'à l'aube ou le crépuscule",
       "effet": "Le hurlement est repris et relayé par des loups ordinaires sur plusieurs kilomètres. Les Garous proches le reconnaissent, y compris des inconnus, et certains esprits aussi ; les humains ne peuvent pas l'intercepter. Avec un test de Rage, la portée est limitée à la bawn d'un caern.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Le hurlement porte"
     },
     {
       "nom": "Shredding Skin",
@@ -2303,7 +2379,8 @@
       "groupement": "—",
       "duree": "—",
       "effet": "Don corrompu par le Wyrm. Au lieu de dépenser de la Rage pour se transformer, le Garou sacrifie des niveaux de Santé superficiels, un pour un (jamais un mélange avec la Rage). La douleur ne restaure pas la Rage.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Peau lacérée"
     },
     {
       "nom": "Bite of the Lycan",
@@ -2315,7 +2392,8 @@
       "groupement": "Manipulation + Gloire, opposé à Sang-froid + Résolution",
       "duree": "Une nuit par point de marge",
       "effet": "Don corrompu par le Wyrm. Après une morsure réussie, la victime sombre dans ses instincts : la première nuit, elle est constamment en colère ; la deuxième, violente à la moindre provocation ; la troisième, elle n'a plus d'inhibitions. Utilisable sous toutes formes.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Morsure du lycanthrope"
     },
     {
       "nom": "Urban Hunter",
@@ -2327,7 +2405,8 @@
       "groupement": "—",
       "duree": "Une scène",
       "effet": "Don corrompu par le Wyrm. Le Garou désigne sa proie : +½ Sagesse (arrondi sup) à tous les jets pour la pister, la repérer, la traquer ou l'embusquer, tant qu'elle se trouve en milieu urbain. Palier non indiqué dans la mise en page : à confirmer.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Chasseur urbain"
     },
     {
       "nom": "Corrupted Memories",
@@ -2339,7 +2418,8 @@
       "groupement": "Intelligence + Sagesse, opposé à Astuce + Résolution",
       "duree": "Une scène",
       "effet": "Don corrompu par le Wyrm. Un test opposé réussi fait oublier à un humain qui ne connaît pas les Garou la scène précédente ; les souvenirs du Garou sont remplacés par une identité de son choix. Le conteur peut faire ce jet en secret.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Souvenirs corrompus"
     },
     {
       "nom": "Cutting Words",
@@ -2351,7 +2431,8 @@
       "groupement": "Manipulation + Honneur, opposé à Sang-froid + Intelligence",
       "duree": "Un tour par point de marge",
       "effet": "Don corrompu par le Wyrm. En pleine conversation directe, des esprits de souvenirs douloureux font saigner la victime du nez, des oreilles et des yeux : pénalité de deux dés aux jets sociaux et mentaux pendant la marge. Un résultat brutal inflige aussi 1 niveau de Santé superficiel.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Paroles tranchantes"
     },
     {
       "nom": "Hungry Teeth",
@@ -2363,7 +2444,8 @@
       "groupement": "—",
       "duree": "Une scène",
       "effet": "Don corrompu par le Wyrm. Gratuit en crinos : +½ Sagesse (arrondi sup) aux dégâts de morsure contre les esprits dans l'Umbra, ou +1 dé contre esprits et fomori dans le monde réel. Tuer un surnaturel avec ce don restaure 1 point de Volonté superficiel.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Dents affamées"
     },
     {
       "nom": "Wyrm-Speech",
@@ -2375,7 +2457,8 @@
       "groupement": "Charisme + Gloire, opposé à Sang-froid + Résolution",
       "duree": "Tant que les dégâts sont infligés",
       "effet": "Don corrompu par le Wyrm. Le Garou déchire le nom véritable d'un esprit ou d'une créature : dégâts superficiels de Santé ou de Volonté (au choix) par point de marge, et les 10 doubles peuvent rendre un niveau aggravé. Peut aussi neutraliser un talisman (diff 2 + son coût) ou détruire un talen (marge 2+) ou un talisman (critique ou marge 4+).",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Langage du Ver"
     },
     {
       "nom": "Mouth Full of Teeth",
@@ -2387,67 +2470,78 @@
       "groupement": "—",
       "duree": "Une scène, ou jusqu'à ce que le bonus tombe à 0",
       "effet": "Don corrompu par le Wyrm. Les dents se multiplient : chaque morsure reçoit +½ Gloire (arrondi sup) aux dégâts, bonus réduit de 1 à chaque morsure. Une fois à 0, le Garou ne peut plus mordre avant de se reposer sous sa forme de race.",
-      "effetIncomplet": false
+      "effetIncomplet": false,
+      "nomFR": "Gueule pleine de dents"
     },
     {
       "nom": "Umbral Pocket",
       "categorie": "Rongeurs d'os",
       "renomTotal": 3,
-      "aliasDe": "Ragabash"
+      "aliasDe": "Ragabash",
+      "nomFR": "Poche umbrale"
     },
     {
       "nom": "Lullaby",
       "categorie": "Enfants de Gaïa",
       "renomTotal": 3,
-      "aliasDe": "Galliard"
+      "aliasDe": "Galliard",
+      "nomFR": "Berceuse"
     },
     {
       "nom": "Indomitable Spirit",
       "categorie": "Traqueurs des tempêtes",
       "renomTotal": 3,
-      "aliasDe": "Philodox"
+      "aliasDe": "Philodox",
+      "nomFR": "Esprit indomptable"
     },
     {
       "nom": "Entreat",
       "categorie": "Conseil fantôme",
       "renomTotal": 3,
-      "aliasDe": "Théurge"
+      "aliasDe": "Théurge",
+      "nomFR": "Implorer"
     },
     {
       "nom": "Calcify",
       "categorie": "Marcheurs sur verre",
       "renomTotal": 6,
-      "aliasDe": "Philodox"
+      "aliasDe": "Philodox",
+      "nomFR": "Calcifier"
     },
     {
       "nom": "Bolt Hole",
       "categorie": "Gardiens du grand cerf",
       "renomTotal": 6,
-      "aliasDe": "Théurge"
+      "aliasDe": "Théurge",
+      "nomFR": "Trou de fuite"
     },
     {
       "nom": "Tug the Leash",
       "categorie": "Griffes rouges",
       "renomTotal": 3,
-      "aliasDe": "Ahroun"
+      "aliasDe": "Ahroun",
+      "nomFR": "Tirer sur la laisse"
     },
     {
       "nom": "Jump Scare",
       "categorie": "Seigneurs de l'ombre",
       "renomTotal": 6,
-      "aliasDe": "Ragabash"
+      "aliasDe": "Ragabash",
+      "nomFR": "Frayeur soudaine"
     },
     {
       "nom": "Summon Implement",
       "categorie": "Arpenteurs silencieux",
       "renomTotal": 3,
-      "aliasDe": "Théurge"
+      "aliasDe": "Théurge",
+      "nomFR": "Invoquer un outil"
     },
     {
       "nom": "Light of the Moon",
       "categorie": "Crocs d'argent",
       "renomTotal": 6,
-      "aliasDe": "Ahroun"
+      "aliasDe": "Ahroun",
+      "nomFR": "Lumière de la lune"
     }
   ],
   "RITES": [
