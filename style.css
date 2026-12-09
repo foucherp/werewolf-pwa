@@ -79,3 +79,5 @@ nav .tab-short{display:none}nav button{min-width:0}@media(max-width:600px){nav #
 #panel{touch-action:pan-y pinch-zoom}
 
 .touchstone-note-reading{flex:1;min-height:34px;padding:5px 7px;font-size:14px;line-height:1.25;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;color:var(--text)}
+
+.power-translation{display:block;font-size:.8em;font-style:italic;font-weight:normal;color:var(--muted);margin:2px 0;flex-basis:100%}
