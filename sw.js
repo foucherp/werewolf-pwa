@@ -1,5 +1,5 @@
-const CACHE='werewolf-shell-0.0.22';
-const ASSETS=['./','./index.html','./style.css','./app.js','./data/reference.json','./manifest.webmanifest','./icon.svg','./pwa.js'];
+const CACHE='werewolf-shell-0.0.23';
+const ASSETS=['./','./index.html','./style.css','./app.js','./data/reference.json','./manifest.webmanifest','./icon.svg','./icon-180.png','./icon-192.png','./icon-512.png','./pwa.js'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(p=>new Request(p,{cache:'reload'}))))));
 self.addEventListener('message',e=>{if(e.data==='ACTIVATE_UPDATE')self.skipWaiting()});
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('werewolf-shell-')&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));
